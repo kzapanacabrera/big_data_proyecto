@@ -32,3 +32,5 @@ Thumbs.db
 # infra/nodos/vm1.env, vm2.env y vm3.env son configuración pública.
 # Se conservan fuentes, datos sintéticos, muestras y evidencias académicas.
 
+*.md
+/.agents
