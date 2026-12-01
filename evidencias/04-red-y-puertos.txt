@@ -1,0 +1,83 @@
+RED Y PUERTOS | Verificación SSH de las VM
+28 de noviembre de 2026
+
+VM1
+ubuntuserver
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 metric 100 
+               total        used        free      shared  buff/cache   available
+Mem:           13209         683       10271           0        2542       12525
+Swap:              0           0           0
+
+Puertos locales registrados antes de instalar:
+udp UNCONN 0      0            127.0.0.54:53    0.0.0.0:*
+udp UNCONN 0      0         127.0.0.53%lo:53    0.0.0.0:*
+udp UNCONN 0      0      10.0.2.15%enp0s3:68    0.0.0.0:*
+udp UNCONN 0      0             127.0.0.1:323   0.0.0.0:*
+udp UNCONN 0      0                 [::1]:323      [::]:*
+tcp LISTEN 0      4096            0.0.0.0:22    0.0.0.0:*
+tcp LISTEN 0      4096         127.0.0.54:53    0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:46319 0.0.0.0:*
+tcp LISTEN 0      4096      127.0.0.53%lo:53    0.0.0.0:*
+tcp LISTEN 0      4096               [::]:22       [::]:*
+
+SSH entre máquinas mediante las direcciones publicadas:
+26.198.56.191:2222 alcanzable
+26.114.70.108:2222 alcanzable
+26.32.88.239:4444 alcanzable
+
+VM2
+vm2
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 metric 100 
+               total        used        free      shared  buff/cache   available
+Mem:            2968         261        2068           1         638        2550
+Swap:              0           0           0
+
+Puertos locales registrados antes de instalar:
+udp UNCONN 0      0         127.0.0.53%lo:53    0.0.0.0:*
+udp UNCONN 0      0      10.0.2.15%enp0s3:68    0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:33755 0.0.0.0:*
+tcp LISTEN 0      4096      127.0.0.53%lo:53    0.0.0.0:*
+tcp LISTEN 0      128             0.0.0.0:22    0.0.0.0:*
+tcp LISTEN 0      128                [::]:22       [::]:*
+
+SSH entre máquinas mediante las direcciones publicadas:
+26.198.56.191:2222 alcanzable
+26.114.70.108:2222 alcanzable
+26.32.88.239:4444 alcanzable
+
+VM3
+vm3
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 metric 100 
+               total        used        free      shared  buff/cache   available
+Mem:            1642         830          79           1         887         812
+Swap:           2047           0        2047
+
+Puertos locales registrados antes de instalar:
+udp UNCONN 0      0            127.0.0.54:53    0.0.0.0:*
+udp UNCONN 0      0         127.0.0.53%lo:53    0.0.0.0:*
+udp UNCONN 0      0      10.0.2.15%enp0s3:68    0.0.0.0:*
+udp UNCONN 0      0             127.0.0.1:323   0.0.0.0:*
+udp UNCONN 0      0                 [::1]:323      [::]:*
+tcp LISTEN 0      4096            0.0.0.0:22    0.0.0.0:*
+tcp LISTEN 0      4096         127.0.0.54:53    0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:38475 0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:19001 0.0.0.0:*
+tcp LISTEN 0      4096      127.0.0.53%lo:53    0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:1338  0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:10256 0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:10249 0.0.0.0:*
+tcp LISTEN 0      4096          127.0.0.1:10248 0.0.0.0:*
+tcp LISTEN 0      4096                  *:16443       *:*
+tcp LISTEN 0      4096                  *:10257       *:*
+tcp LISTEN 0      4096                  *:10259       *:*
+tcp LISTEN 0      4096               [::]:22       [::]:*
+tcp LISTEN 0      4096                  *:10250       *:*
+tcp LISTEN 0      4096                  *:25000       *:*
+
+SSH entre máquinas mediante las direcciones publicadas:
+26.198.56.191:2222 alcanzable
+26.114.70.108:2222 alcanzable
+26.32.88.239:4444 alcanzable

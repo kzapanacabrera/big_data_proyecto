@@ -1,0 +1,54 @@
+Sistema académico · comprobaciones de lectura para la guía de defensa
+29 de noviembre de 2026. Muestras tomadas entre las 18:48 y las 18:59 UTC.
+
+Carpetas verificadas mediante SSH
+VM1   ubuntuserver   /home/kevin/bigdata-academico
+VM2   vm2            /home/logan/bigdata-academico
+VM3   vm3            /home/ubuntu/bigdata-academico
+
+Interfaces probadas desde Windows por reenvío SSH a VM1
+Servicio y destino                 Puerto local   Recurso               HTTP
+DataNode en 10.77.36.11:9864       19864          /datanode.html        200
+DataNode en 10.77.36.12:9864       29864          /datanode.html        200
+DataNode en 10.77.36.13:9864       39864          /datanode.html        200
+NodeManager en 10.77.36.11:8042    18042          /node                 200
+NodeManager en 10.77.36.12:8042    28042          /node                 200
+NodeManager en 10.77.36.13:8042    38042          /node                 200
+Trino en 10.77.36.11:8080          18080          /v1/info              200
+Trino en 10.77.36.12:8080          28080          /v1/info              200
+Trino en 10.77.36.13:8080          38080          /v1/info              200
+Superset en VM1:8090               18090          /health               200
+MinIO en VM1:9001                  19001          /                     200
+NameNode en VM1:9870               19870          /dfshealth.html       200
+ResourceManager en VM1:8088        18088          /cluster/nodes        200
+Trino UI en VM1:8080               18080          /ui/                  200
+Spark en VM1:4040                  14040          /StreamingQuery/      200
+
+Capturas individuales de las páginas originales de YARN
+VM1   NodeHealthStatus true   4 GB     3 vcores   capturas/33-vm1-nodemanager.png
+VM2   NodeHealthStatus true   1 GB     2 vcores   capturas/33-vm2-nodemanager.png
+VM3   NodeHealthStatus true   256 MB   1 vcore    capturas/33-vm3-nodemanager.png
+
+Identidad del servicio Trino en cada nodo
+academico-vm1  ACTIVE   coordinator=true    versión 484
+academico-vm2  ACTIVE   coordinator=false   versión 484
+academico-vm3  ACTIVE   coordinator=false   versión 484
+
+Muestra de SELECT node_id, count(*) FROM system.runtime.tasks GROUP BY node_id
+academico-vm1   1
+academico-vm2   3
+academico-vm3   4
+
+Bloques HDFS, hdfs fsck /academico/verificacion/lectura.txt -files -blocks -locations
+40 bytes, replication=3, un bloque OK, Live_repl=3, estado HEALTHY.
+Copias observadas en 10.77.36.11:9866, 10.77.36.13:9866 y 10.77.36.12:9866.
+
+Ejemplo de inscripción seguido desde el primer registro CSV hasta el agregado Gold
+inscripcion_id       periodo_id   sede     carrera_id   total_del_grupo
+E00002-2025-1-IND001 2025-1       La Paz   IND          136
+
+Archivo de datos devuelto por iceberg.gold."matricula_periodo$files"
+PARQUET  s3a://gold/academico/matricula_periodo/data/00000-51-87abc081-d405-4a2c-a1f6-3380b2ed83e6-0-00001.parquet
+Volumen MinIO en VM1   /var/lib/docker/volumes/bigdata-academico_minio/_data
+Volumen de bloques HDFS verificado en VM1 y VM2   /var/lib/docker/volumes/bigdata-academico_hdfs-data/_data
+Checkpoint del contenedor Spark en VM1   /home/kevin/bigdata-academico/estado/streaming -> /checkpoint

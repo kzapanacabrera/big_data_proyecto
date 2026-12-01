@@ -1,0 +1,1 @@
+{"documentos_copiados": 29, "archivos_entrega_verificados": 168, "guia": "/home/kevin/bigdata-academico/GUIA_STREAMING_CONTINUO.md", "bloques_bash_validos": 9}

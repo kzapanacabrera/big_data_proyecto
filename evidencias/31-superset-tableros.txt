@@ -1,0 +1,11 @@
+Tableros de Superset comprobados en el navegador
+Apertura UTC: 2026-11-29T18:34:19+00:00
+
+Matrícula académica | 2 KPI [7,384; 5] | 3 gráficos visibles | HTTP [200, 200, 200, 200, 200] | iceberg.gold.matricula_periodo
+Rendimiento académico | 2 KPI [70.8; 93.1%] | 3 gráficos visibles | HTTP [200, 200, 200, 200, 200] | iceberg.gold.rendimiento_materia
+Asistencia académica | 2 KPI [24,776; 14.0%] | 3 gráficos visibles | HTTP [200, 200, 200, 200, 200] | iceberg.gold.asistencia_periodo
+Retención académica | 2 KPI [1,126; 86.3%] | 3 gráficos visibles | HTTP [200, 200, 200, 200, 200] | iceberg.gold.retencion_cohorte
+
+Las cuatro pestañas incluyeron el propósito del tablero y su fuente Gold.
+El lote DEF-461afadc4d73 se publicó a las 18:34:33 UTC y se verificó a las 18:35:46 UTC.
+El navegador mantuvo abiertas las pestañas hasta la verificación del lote.

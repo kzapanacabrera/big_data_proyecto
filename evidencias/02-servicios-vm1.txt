@@ -1,0 +1,7 @@
+time="2026-11-28T22:40:10Z" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+VM: ubuntuserver
+SERVICE    STATUS                   PORTS
+minio      Up 7 seconds             10.77.36.11:9000->9000/tcp, 127.0.0.1:9000-9001->9000-9001/tcp
+postgres   Up 7 seconds (healthy)   127.0.0.1:55432->5432/tcp
+PostgreSQL, prueba SQL SELECT 1: 1
+MinIO, API local /minio/health/ready: HTTP 200

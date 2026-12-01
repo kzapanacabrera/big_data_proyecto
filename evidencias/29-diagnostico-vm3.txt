@@ -1,0 +1,209 @@
+Diagnóstico de reinicios en VM3
+
+Sun Nov 29 12:32:47 AM UTC 2026
+2026-11-29 00:30:52
+               total        used        free      shared  buff/cache   available
+Mem:            3398        1811         324           1        1483        1586
+Swap:           2047           0        2047
+NAME      TYPE SIZE USED PRIO
+/swap.img file   2G   0B   -1
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   23G   14G  8.2G  63% /
+4
+/dev/fd/3: line 8: last: command not found
+--- Diagnóstico privilegiado de lectura ---
+
+IDX BOOT ID                          FIRST ENTRY                 LAST ENTRY
+ -6 e22be0feb93b490eb3129179fdaf3a30 Sat 2026-11-28 20:27:36 UTC Sat 2026-11-28 20:30:14 UTC
+ -5 ce31a5b765d84a83acba18d816a2a9b9 Sat 2026-11-28 20:30:49 UTC Sat 2026-11-28 20:45:21 UTC
+ -4 dd8f1922eee444168c0f64960941fb05 Sat 2026-11-28 20:49:26 UTC Sat 2026-11-28 21:51:05 UTC
+ -3 a61a10409a6d494ab5cab7ef977fbc0d Sat 2026-11-28 22:03:07 UTC Sat 2026-11-28 22:03:17 UTC
+ -2 66f72ee0813a4c2a976d88e75ae8b74d Sat 2026-11-28 22:07:00 UTC Sun 2026-11-29 00:20:28 UTC
+ -1 dbb5eba9ad464ba6959c72c3e579712f Sun 2026-11-29 00:26:14 UTC Sun 2026-11-29 00:27:57 UTC
+  0 5b5cbd4ea1d24bf0a4e3ef97640e53c9 Sun 2026-11-29 00:31:00 UTC Sun 2026-11-29 00:32:48 UTC
+=== Arranque -2 | eventos críticos del kernel ===
+2026-11-28T22:07:00+00:00 ubuntu kernel: Calibrating delay loop (skipped) preset value.. 4191.96 BogoMIPS (lpj=2095982)
+2026-11-28T22:07:00+00:00 ubuntu kernel: NMI watchdog: Perf NMI watchdog permanently disabled
+2026-11-28T22:07:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'fair_share'
+2026-11-28T22:07:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'bang_bang'
+2026-11-28T22:07:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'step_wise'
+2026-11-28T22:07:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'user_space'
+2026-11-28T22:07:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'power_allocator'
+2026-11-28T22:07:09+00:00 vm3 systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+2026-11-28T22:08:09+00:00 vm3 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 26s! [swapper/0:0]
+2026-11-28T22:08:09+00:00 vm3 kernel: Call Trace:
+2026-11-28T22:08:09+00:00 vm3 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 25389140210 wd_nsec: 25389127917
+2026-11-28T22:09:59+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+2026-11-28T22:10:14+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 5 times, consider switching to WQ_UNBOUND
+2026-11-28T22:10:18+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+2026-11-28T22:11:15+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 11 times, consider switching to WQ_UNBOUND
+2026-11-28T22:16:10+00:00 vm3 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 30s! [swapper/0:0]
+2026-11-28T22:16:10+00:00 vm3 kernel: Call Trace:
+2026-11-28T22:16:10+00:00 vm3 kernel: watchdog: BUG: soft lockup - CPU#1 stuck for 30s! [install:9814]
+2026-11-28T22:16:59+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 19 times, consider switching to WQ_UNBOUND
+2026-11-28T22:18:50+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 35 times, consider switching to WQ_UNBOUND
+2026-11-28T22:22:33+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 67 times, consider switching to WQ_UNBOUND
+2026-11-28T22:24:07+00:00 vm3 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 24s! [swapper/0:0]
+2026-11-28T22:24:07+00:00 vm3 kernel: Call Trace:
+2026-11-28T22:33:51+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 131 times, consider switching to WQ_UNBOUND
+2026-11-28T23:39:56+00:00 vm3 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 139s! [bash:2168]
+2026-11-28T23:39:59+00:00 vm3 kernel: Call Trace:
+2026-11-28T23:40:00+00:00 vm3 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 146777865171 wd_nsec: 146777793935
+2026-11-29T00:19:43+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 259 times, consider switching to WQ_UNBOUND
+=== Arranque -2 | últimas líneas ===
+2026-11-29T00:19:29+00:00 vm3 microk8s.daemon-kubelite[102973]: I1129 00:19:29.577827  102973 scope.go:122] "RemoveContainer" containerID="506b9c66da4187871d3645fd9002580109db7c14fe2ed0cdef3f7aa682bc59ab"
+2026-11-29T00:19:29+00:00 vm3 microk8s.daemon-kubelite[102973]: E1129 00:19:29.603619  102973 pod_workers.go:1324] "Error syncing pod, skipping" err="failed to \"StartContainer\" for \"calico-node\" with CrashLoopBackOff: \"back-off 5m0s restarting failed container=calico-node pod=calico-node-hkjw8_kube-system(0e37c056-058c-4995-bd08-6b9c47c33a30)\"" pod="kube-system/calico-node-hkjw8" podUID="0e37c056-058c-4995-bd08-6b9c47c33a30"
+2026-11-29T00:19:34+00:00 vm3 kernel: audit: type=1400 audit(1795911574.787:2087): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=148648 comm="runc:[2:INIT]"
+2026-11-29T00:19:38+00:00 vm3 kernel: audit: type=1400 audit(1795911578.619:2088): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=148683 comm="runc:[2:INIT]"
+2026-11-29T00:19:43+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 259 times, consider switching to WQ_UNBOUND
+2026-11-29T00:19:44+00:00 vm3 kernel: audit: type=1400 audit(1795911584.681:2089): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=148813 comm="runc:[2:INIT]"
+2026-11-29T00:19:48+00:00 vm3 kernel: audit: type=1400 audit(1795911588.665:2090): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=148923 comm="runc:[2:INIT]"
+2026-11-29T00:19:55+00:00 vm3 kernel: audit: type=1400 audit(1795911595.180:2091): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149057 comm="runc:[2:INIT]"
+2026-11-29T00:19:58+00:00 vm3 kernel: audit: type=1400 audit(1795911598.645:2092): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149080 comm="runc:[2:INIT]"
+2026-11-29T00:20:01+00:00 vm3 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+2026-11-29T00:20:01+00:00 vm3 systemd[1]: sysstat-collect.service: Deactivated successfully.
+2026-11-29T00:20:01+00:00 vm3 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+2026-11-29T00:20:04+00:00 vm3 kernel: audit: type=1400 audit(1795911604.729:2093): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149215 comm="runc:[2:INIT]"
+2026-11-29T00:20:09+00:00 vm3 kernel: audit: type=1400 audit(1795911609.098:2094): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149328 comm="runc:[2:INIT]"
+2026-11-29T00:20:14+00:00 vm3 kernel: audit: type=1400 audit(1795911614.678:2095): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149462 comm="runc:[2:INIT]"
+2026-11-29T00:20:18+00:00 vm3 kernel: audit: type=1400 audit(1795911618.667:2096): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149482 comm="runc:[2:INIT]"
+2026-11-29T00:20:24+00:00 vm3 kernel: audit: type=1400 audit(1795911624.785:2097): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149614 comm="runc:[2:INIT]"
+2026-11-29T00:20:28+00:00 vm3 kernel: audit: type=1400 audit(1795911628.715:2098): apparmor="AUDIT" operation="change_onexec" class="file" info="change_profile unprivileged unconfined converted to stacking" profile="unconfined" name="cri-containerd.apparmor.d" pid=149723 comm="runc:[2:INIT]"
+=== Arranque -1 | eventos críticos del kernel ===
+2026-11-29T00:26:14+00:00 ubuntu kernel: Calibrating delay loop (skipped) preset value.. 4191.96 BogoMIPS (lpj=2095982)
+2026-11-29T00:26:14+00:00 ubuntu kernel: NMI watchdog: Perf NMI watchdog permanently disabled
+2026-11-29T00:26:14+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'fair_share'
+2026-11-29T00:26:14+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'bang_bang'
+2026-11-29T00:26:14+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'step_wise'
+2026-11-29T00:26:14+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'user_space'
+2026-11-29T00:26:14+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'power_allocator'
+2026-11-29T00:26:24+00:00 vm3 systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+2026-11-29T00:27:04+00:00 vm3 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 4637489012 wd_nsec: 4637486640
+2026-11-29T00:27:33+00:00 vm3 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+=== Arranque -1 | últimas líneas ===
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + grep -e 1 /proc/sys/net/ipv6/conf/all/forwarding
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + echo 'Enable ip forwarding for ipv6'
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: Enable ip forwarding for ipv6
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + echo 1
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + '[' -f /var/snap/microk8s/9072/var/lock/host-access-enabled ']'
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + '[' -f /proc/sys/net/netfilter/nf_conntrack_max ']'
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + grep -E lxc /proc/1/environ
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + '[' -f /proc/sys/net/bridge/bridge-nf-call-iptables ']'
+2026-11-29T00:27:51+00:00 vm3 microk8s.daemon-kubelite[4452]: + /sbin/modprobe br_netfilter
+2026-11-29T00:27:52+00:00 vm3 kernel: Bridge firewalling registered
+2026-11-29T00:27:52+00:00 vm3 microk8s.daemon-kubelite[4452]: + echo 'Successfully loaded br_netfilter module.'
+2026-11-29T00:27:52+00:00 vm3 microk8s.daemon-kubelite[4452]: Successfully loaded br_netfilter module.
+2026-11-29T00:27:52+00:00 vm3 microk8s.daemon-kubelite[4452]: + '[' -f /proc/sys/net/bridge/bridge-nf-call-iptables ']'
+2026-11-29T00:27:52+00:00 vm3 microk8s.daemon-kubelite[4452]: + grep 0 /proc/sys/net/bridge/bridge-nf-call-iptables
+2026-11-29T00:27:52+00:00 vm3 microk8s.daemon-kubelite[4788]: ++ cat /var/snap/microk8s/9072/args/kubelite
+2026-11-29T00:27:52+00:00 vm3 microk8s.daemon-kubelite[4452]: + declare -a $'args=(--scheduler-args-file=$SNAP_DATA/args/kube-scheduler\n--controller-manager-args-file=$SNAP_DATA/args/kube-controller-manager\n--proxy-args-file=$SNAP_DATA/args/kube-proxy\n--kubelet-args-file=$SNAP_DATA/args/kubelet\n--apiserver-args-file=$SNAP_DATA/args/kube-apiserver\n--kubeconfig-file=$SNAP_DATA/credentials/client.config\n--start-control-plane=true)'
+2026-11-29T00:27:52+00:00 vm3 microk8s.daemon-kubelite[4452]: + exec /snap/microk8s/9072/kubelite --scheduler-args-file=/var/snap/microk8s/9072/args/kube-scheduler --controller-manager-args-file=/var/snap/microk8s/9072/args/kube-controller-manager --proxy-args-file=/var/snap/microk8s/9072/args/kube-proxy --kubelet-args-file=/var/snap/microk8s/9072/args/kubelet --apiserver-args-file=/var/snap/microk8s/9072/args/kube-apiserver --kubeconfig-file=/var/snap/microk8s/9072/credentials/client.config --start-control-plane=true
+2026-11-29T00:27:57+00:00 vm3 systemd-resolved[578]: Using degraded feature set UDP instead of UDP+EDNS0 for DNS server 192.168.1.1.
+=== Arranque 0 | eventos críticos del kernel ===
+2026-11-29T00:31:00+00:00 ubuntu kernel: Calibrating delay loop (skipped) preset value.. 4191.96 BogoMIPS (lpj=2095982)
+2026-11-29T00:31:00+00:00 ubuntu kernel: NMI watchdog: Perf NMI watchdog permanently disabled
+2026-11-29T00:31:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'fair_share'
+2026-11-29T00:31:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'bang_bang'
+2026-11-29T00:31:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'step_wise'
+2026-11-29T00:31:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'user_space'
+2026-11-29T00:31:00+00:00 ubuntu kernel: thermal_sys: Registered thermal governor 'power_allocator'
+2026-11-29T00:31:13+00:00 vm3 systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+=== Arranque 0 | últimas líneas ===
+2026-11-29T00:32:46+00:00 vm3 microk8s.daemon-containerd[5527]: time="2026-11-29T00:32:46.225476922Z" level=info msg="StartContainer for \"cedffdfb6cc950c52c3204ac1bb6db00c3ab1045a87c079d0d0bd8b48736c00e\" returns successfully"
+2026-11-29T00:32:46+00:00 vm3 sshd-session[6716]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-11-29T00:32:46+00:00 vm3 systemd-logind[1152]: New session '10' of user 'ubuntu' with class 'user' and type 'tty'.
+2026-11-29T00:32:46+00:00 vm3 systemd[1]: Started session-10.scope - Session 10 of User ubuntu.
+2026-11-29T00:32:47+00:00 vm3 microk8s.daemon-kubelite[5849]: W1129 00:32:47.686295    5849 logging.go:55] [core] [Channel #321 SubChannel #322]grpc: addrConn.createTransport failed to connect to {Addr: "unix:///var/snap/microk8s/9072/var/kubernetes/backend/kine.sock:12379", ServerName: "kine.sock:12379", BalancerAttributes: {"<%!p(pickfirstleaf.managedByPickfirstKeyType={})>": "<%!p(bool=true)>" }}. Err: connection error: desc = "transport: Error while dialing: dial unix /var/snap/microk8s/9072/var/kubernetes/backend/kine.sock:12379: operation was canceled"
+2026-11-29T00:32:48+00:00 vm3 microk8s.daemon-containerd[5527]: time="2026-11-29T00:32:48.298861365Z" level=info msg="received container exit event container_id:\"cedffdfb6cc950c52c3204ac1bb6db00c3ab1045a87c079d0d0bd8b48736c00e\" id:\"cedffdfb6cc950c52c3204ac1bb6db00c3ab1045a87c079d0d0bd8b48736c00e\" pid:6805 exited_at:{seconds:1795912368 nanos:288272280}"
+2026-11-29T00:32:48+00:00 vm3 sudo[6924]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-29T00:32:48+00:00 vm3 sudo[6924]: ubuntu :  PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/sh -c \njournalctl --list-boots --no-pager | tail -8\nfor boot in -2 -1 0; do\n  echo \"=== Arranque $boot | eventos cr\u{ed}ticos del kernel ===\"\n  journalctl -k -b \"$boot\" -n 2500 --no-pager -o short-iso | grep -Ei \"out of memory|oom-kill|Killed process|memory cgroup|watchdog|soft lockup|hard lockup|hung task|blocked for more than|I/O error|call trace|panic|segfault|thermal|reset|reboot|ext4-fs error|BUG:\" | tail -45\n  echo \"=== Arranque $boot | \u{fa}ltimas l\u{ed}neas ===\"\n  journalctl -b \"$boot\" -n 18 --no-pager -o short-iso | sed -E \"s#(https?|postgresql)://[^[:space:]]+#[URL]#g\"\ndone\necho \"=== Contenedores ===\"\ndocker ps -a --format \"{{.Names}} {{.Status}}\" | sort\ndocker inspect --format \"{{.Name}} | {{.State.Status}} | OOM={{.State.OOMKilled}} | Exit={{.State.ExitCode}} | Reinicios={{.RestartCount}} | LimiteRAM={{.HostConfig.Memory}}\" [...]
+2026-11-29T00:32:48+00:00 vm3 sudo[6924]: [...]  bigdata-academico-datanode-1 bigdata-academico-nodemanager-1 bigdata-academico-kafka-1 bigdata-academico-trino-1\ndocker stats --no-stream --format \"{{.Name}} | CPU={{.CPUPerc}} | RAM={{.MemUsage}}\"\necho \"=== Presi\u{f3}n del sistema ===\"\ncat /proc/pressure/memory /proc/pressure/io\nsystemctl --failed --no-legend\n
+2026-11-29T00:32:48+00:00 vm3 systemd[1]: var-snap-microk8s-common-run-containerd-io.containerd.runtime.v2.task-k8s.io-cedffdfb6cc950c52c3204ac1bb6db00c3ab1045a87c079d0d0bd8b48736c00e-rootfs.mount: Deactivated successfully.
+2026-11-29T00:32:48+00:00 vm3 kernel: workqueue: blk_mq_requeue_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+2026-11-29T00:32:48+00:00 vm3 kernel: workqueue: blk_mq_requeue_work hogged CPU for >10000us 5 times, consider switching to WQ_UNBOUND
+2026-11-29T00:32:49+00:00 vm3 microk8s.daemon-containerd[5527]: time="2026-11-29T00:32:49.361319530Z" level=info msg="CreateContainer within sandbox \"7fc59b9d61f20ad7c551d132967ca721cdbbb534472424bc161afaaa761d68b6\" for container &ContainerMetadata{Name:install-cni,Attempt:3,}"
+2026-11-29T00:32:49+00:00 vm3 systemd[1]: var-snap-microk8s-common-var-lib-containerd-tmpmounts-containerd\x2dmount225788905.mount: Deactivated successfully.
+2026-11-29T00:32:49+00:00 vm3 microk8s.daemon-containerd[5527]: time="2026-11-29T00:32:49.542596645Z" level=info msg="Container ad20ccb7038b9aa87476aed7a6ad80acea780b612870dd223656927737c72249: CDI devices from CRI Config.CDIDevices: []"
+2026-11-29T00:32:49+00:00 vm3 microk8s.daemon-containerd[5527]: time="2026-11-29T00:32:49.700909066Z" level=info msg="CreateContainer within sandbox \"7fc59b9d61f20ad7c551d132967ca721cdbbb534472424bc161afaaa761d68b6\" for &ContainerMetadata{Name:install-cni,Attempt:3,} returns container id \"ad20ccb7038b9aa87476aed7a6ad80acea780b612870dd223656927737c72249\""
+2026-11-29T00:32:49+00:00 vm3 microk8s.daemon-containerd[5527]: time="2026-11-29T00:32:49.726359442Z" level=info msg="StartContainer for \"ad20ccb7038b9aa87476aed7a6ad80acea780b612870dd223656927737c72249\""
+2026-11-29T00:32:49+00:00 vm3 microk8s.daemon-containerd[5527]: time="2026-11-29T00:32:49.771541666Z" level=info msg="connecting to shim ad20ccb7038b9aa87476aed7a6ad80acea780b612870dd223656927737c72249" address="unix:///run/containerd/s/5faedfffc1caf56dbd6d6008d1774a87ccaabc4e0cc064ae4885cf588cee0cb8" protocol=ttrpc version=3
+=== Contenedores ===
+bigdata-academico-datanode-1 Up About a minute
+bigdata-academico-kafka-1 Up About a minute
+bigdata-academico-nodemanager-1 Up About a minute
+bigdata-academico-trino-1 Up About a minute (unhealthy)
+/bigdata-academico-datanode-1 | running | OOM=false | Exit=0 | Reinicios=0 | LimiteRAM=0
+/bigdata-academico-nodemanager-1 | running | OOM=false | Exit=0 | Reinicios=0 | LimiteRAM=0
+/bigdata-academico-kafka-1 | running | OOM=false | Exit=0 | Reinicios=0 | LimiteRAM=0
+/bigdata-academico-trino-1 | running | OOM=false | Exit=0 | Reinicios=0 | LimiteRAM=0
+bigdata-academico-kafka-1 | CPU=39.44% | RAM=424MiB / 3.318GiB
+bigdata-academico-trino-1 | CPU=78.59% | RAM=332.2MiB / 3.318GiB
+bigdata-academico-datanode-1 | CPU=2.95% | RAM=215.2MiB / 3.318GiB
+bigdata-academico-nodemanager-1 | CPU=3.84% | RAM=200.7MiB / 3.318GiB
+=== Presión del sistema ===
+some avg10=0.18 avg60=0.03 avg300=0.00 total=92075
+full avg10=0.18 avg60=0.03 avg300=0.00 total=71910
+some avg10=10.40 avg60=9.89 avg300=4.46 total=17027171
+full avg10=0.30 avg60=1.15 avg300=0.76 total=3480690
+
+
+Segunda comprobación
+Sun Nov 29 12:33:44 AM UTC 2026
+2026-11-29 00:30:52
+               total        used        free      shared  buff/cache   available
+Mem:            3398        2189         123           1        1312        1208
+Swap:           2047           0        2047
+
+Virtualizacion: oracle
+=== Traza del bloqueo de 139 segundos ===
+2026-11-28T23:39:56+00:00 vm3 kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 139s! [bash:2168]
+2026-11-28T23:39:57+00:00 vm3 kernel: Modules linked in: veth xfrm_user xfrm_algo xt_set ip_set nft_chain_nat tcp_diag udp_diag inet_diag wireguard libcurve25519 ip6_udp_tunnel udp_tunnel nf_conntrack_netlink xt_addrtype xt_nat xt_MASQUERADE xt_mark xt_nfacct ipt_REJECT nf_reject_ipv4 xt_tcpudp overlay ip6table_filter nfnetlink_acct ip6table_mangle xt_conntrack iptable_mangle ip6table_nat ip6_tables iptable_nat nf_nat br_netfilter bridge stp llc nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nft_compat nf_tables iptable_filter xt_comment ip_tables x_tables qrtr nfnetlink cfg80211 binfmt_misc intel_rapl_msr intel_rapl_common snd_intel8x0 snd_ac97_codec ac97_bus snd_pcm snd_timer vmwgfx snd vga16fb drm_ttm_helper vgastate soundcore i2c_piix4 ttm vboxguest i2c_smbus joydev input_leds mac_hid sch_fq_codel efi_pstore dm_multipath vsock_loopback vmw_vsock_virtio_transport_common vmw_vsock_vmci_transport vsock vmw_vmci hid_generic usbhid ahci video psmouse ghash_clmulni_intel hid wmi libahci e1000 serio_raw pata_acpi dm_mirror dm_region_hash dm_log msr
+2026-11-28T23:39:58+00:00 vm3 kernel: CPU: 0 UID: 1000 PID: 2168 Comm: bash Tainted: G             L      7.0.0-30-generic #30-Ubuntu PREEMPT(lazy) 
+2026-11-28T23:39:59+00:00 vm3 kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+2026-11-28T23:39:59+00:00 vm3 kernel: RIP: 0010:_raw_spin_unlock_irqrestore+0x21/0x60
+2026-11-28T23:39:59+00:00 vm3 kernel: Call Trace:
+2026-11-28T23:39:59+00:00 vm3 kernel: RIP: 0010:rep_movs_alternative+0x33/0x90
+2026-11-28T23:40:00+00:00 vm3 kernel: RIP: 0033:0x7218056a0666
+2026-11-28T23:40:00+00:00 vm3 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 146777865171 wd_nsec: 146777793935
+=== Cierre en el arranque -2 ===
+=== Cierre en el arranque -1 ===
+=== Servicios MicroK8s ===
+snap.microk8s.daemon-apiserver-kicker.service active running
+snap.microk8s.daemon-cluster-agent.service active running
+snap.microk8s.daemon-containerd.service active running
+snap.microk8s.daemon-k8s-dqlite.service active running
+snap.microk8s.daemon-kubelite.service active running
+java            362292 40.6
+kubelite        317584 36.7
+java            221604 22.6
+java            202812 27.4
+k8s-dqlite      135716 12.4
+containerd      54788  2.8
+containerd      54400  8.0
+containerd-shim 12408  1.2
+containerd-shim 12004  1.2
+containerd-shim 11528  0.4
+containerd-shim 11448  0.5
+containerd-shim 10996  0.3
+=== Estado Docker actual ===
+bigdata-academico-kafka-1 | Up 2 minutes
+bigdata-academico-trino-1 | Up 2 minutes (healthy)
+bigdata-academico-datanode-1 | Up 2 minutes
+bigdata-academico-nodemanager-1 | Up 2 minutes
+
+
+Servicios del clúster comprobados desde VM1
+Sun Nov 29 00:34:25 UTC 2026
+HDFS activos ['10.77.36.11:9866', '10.77.36.12:9866', '10.77.36.13:9866']
+YARN [('vm2', 'RUNNING', 0), ('10.77.36.13', 'RUNNING', 0), ('ubuntuserver', 'RUNNING', 0)]
+Consulta 1 | 3 filas
+node_id | state
+["academico-vm1", "active"]
+["academico-vm2", "active"]
+["academico-vm3", "active"]
+Consultas ejecutadas: 1
+Topic: academico.eventos	TopicId: o0J58QhQQmi261uE_PNzbw	PartitionCount: 3	ReplicationFactor: 3	Configs: min.insync.replicas=2
+	Topic: academico.eventos	Partition: 0	Leader: 1	Replicas: 1,2,3	Isr: 2,1,3	Elr: 	LastKnownElr: 
+	Topic: academico.eventos	Partition: 1	Leader: 2	Replicas: 2,3,1	Isr: 2,1,3	Elr: 	LastKnownElr: 
+	Topic: academico.eventos	Partition: 2	Leader: 3	Replicas: 3,1,2	Isr: 2,1,3	Elr: 	LastKnownElr: 
+bigdata-academico-streaming Up 14 minutes

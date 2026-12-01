@@ -1,0 +1,55 @@
+name: bigdata-academico
+
+services:
+  generador:
+    image: bigdata-academico/generador:1.0
+    build:
+      context: ../academico
+      dockerfile: ../infra/generador.Dockerfile
+    container_name: bigdata-academico-generador
+    network_mode: host
+    restart: unless-stopped
+    stop_grace_period: 45s
+    command:
+      - --servidores
+      - 10.77.36.11:9092,10.77.36.12:9092,10.77.36.13:9092
+      - --inscripciones
+      - /datos/inscripciones.csv
+      - --intervalo
+      - "${EVENTO_INTERVALO:-0.5}"
+      - --duplicar-cada
+      - "20"
+    volumes:
+      - ../datos/bronze/inscripciones.csv:/datos/inscripciones.csv:ro
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  streaming:
+    image: apache/spark:3.5.8
+    container_name: bigdata-academico-streaming
+    user: "0:0"
+    network_mode: host
+    restart: unless-stopped
+    stop_grace_period: 90s
+    entrypoint: ["bash", "/app/infra/iniciar-streaming.sh"]
+    environment:
+      SPARK_LOCAL_IP: 10.77.36.11
+      AWS_REGION: us-east-1
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Configura MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Configura MINIO_ROOT_PASSWORD}
+    volumes:
+      - ../academico:/app/academico:ro
+      - ./spark/iniciar-streaming.sh:/app/infra/iniciar-streaming.sh:ro
+      - ../estado/streaming:/checkpoint
+      - ivy:/ivy
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  ivy:
+    external: true
+    name: bigdata-academico_ivy

@@ -1,0 +1,35 @@
+ETL académico Bronze, Silver y Gold en YARN
+
+id application_1795911478566_0001
+name Academico-Bronze-Silver-Gold
+state FINISHED
+finalStatus SUCCEEDED
+progress 100.0
+amHostHttpAddress ubuntuserver:8042
+elapsedTime 434298
+memorySeconds 1891858
+vcoreSeconds 1629
+Entrada: hdfs://10.77.36.11:8020/academico/defensa/bronze
+61109684  61109684  /academico/defensa/bronze
+PUBLICADA academico.silver.estudiantes
+PUBLICADA academico.silver.materias
+PUBLICADA academico.silver.periodos
+PUBLICADA academico.silver.eventos
+PUBLICADA academico.silver.inscripciones
+PUBLICADA academico.gold.matricula_periodo
+PUBLICADA academico.gold.rendimiento_materia
+PUBLICADA academico.gold.asistencia_periodo
+PUBLICADA academico.gold.retencion_cohorte
+PUBLICADA academico.gold.riesgo_estudiantil
+26/11/29 00:24:14 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.77.36.11:57884) with ID 3,  ResourceProfileId 0
+26/11/29 00:24:15 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.77.36.11:57892) with ID 2,  ResourceProfileId 0
+26/11/29 00:26:19 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.77.36.12:44602) with ID 1,  ResourceProfileId 0
+26/11/29 00:26:19 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/11/29 00:30:19 INFO SparkContext: Successfully stopped SparkContext
+Ejecutores registrados: {"1": "vm2", "2": "ubuntuserver", "3": "ubuntuserver"}
+Tareas exitosas por nodo: {"ubuntuserver": 81, "vm2": 11}
+Verificado_UTC=2026-11-29T00:30:41Z
+
+Lectura de las salidas publicadas
+Trino Silver ['estudiantes', 'inscripciones', 'eventos'] [[720, 7384, 199368]]
+Trino Gold ['table_name'] [['asistencia_periodo'], ['matricula_periodo'], ['rendimiento_materia'], ['retencion_cohorte'], ['riesgo_estudiantil']]

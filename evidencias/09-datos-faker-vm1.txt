@@ -1,0 +1,15 @@
+bronze-faker.tar.gz: OK
+VERIFICACIÓN DE DATOS ACADÉMICOS | Faker
+Origen: datos/bronze
+estudiantes: 720
+materias: 48
+periodos: 4
+inscripciones: 7384
+calificaciones_finales: 7384
+eventos_total: 199368
+eventos_por_tipo: {'asistencia': 177216, 'calificacion': 22152}
+inscripciones_por_periodo: {'2025-1': 1312, '2025-2': 1824, '2026-1': 2080, '2026-2': 2168}
+Integridad referencial: OK
+Unicidad y orden temporal de los eventos: OK
+Asistencia y cálculo de notas finales: OK
+Mínimo de 100000 eventos: OK

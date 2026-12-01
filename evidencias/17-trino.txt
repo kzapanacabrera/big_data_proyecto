@@ -1,0 +1,12 @@
+Consulta 1 | 3 filas
+node_id | coordinator | state
+["academico-vm1", true, "active"]
+["academico-vm2", false, "active"]
+["academico-vm3", false, "active"]
+Consultas ejecutadas: 1
+Consulta 1 | 3 filas
+Schema
+["default"]
+["information_schema"]
+["system"]
+Consultas ejecutadas: 1

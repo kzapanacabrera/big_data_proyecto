@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-12-01",
+  "objetivo": [
+    "Manual de instalación y despliegue",
+    "Repositorio organizado del proyecto"
+  ],
+  "manual": "GUIA_INSTALACION_PASO_A_PASO.md",
+  "mapa": "docs/ESTRUCTURA_DEL_REPOSITORIO.md",
+  "inventario": "docs/INVENTARIO_REPOSITORIO.csv",
+  "verificador": "scripts/verificar_repositorio.py",
+  "git": {
+    "rama": "main",
+    "ambito": "Repositorio local inicializado. Sin commits ni remoto."
+  },
+  "validacion": {
+    "rutas_requeridas": 50,
+    "consultas_sql": 10,
+    "bloques_bash": 37,
+    "bloques_powershell": 11,
+    "enlaces_locales_revisados": 120,
+    "casos_verificador": [
+      "repositorio válido",
+      "secreto de prueba excluido del inventario",
+      "modificación detectada",
+      "archivo requerido ausente detectado",
+      "ruta privada de prueba registrada en Git detectada",
+      "inventario con distinto orden de filas aceptado"
+    ],
+    "portabilidad": "Comparación de rutas y hashes independiente del orden de enumeración de Windows o Ubuntu"
+  },
+  "ubicaciones_ubuntu_vm1": {
+    "manual": "/home/kevin/bigdata-academico/entrega/GUIA_INSTALACION_PASO_A_PASO.md",
+    "repositorio": "/home/kevin/bigdata-academico/entrega",
+    "mapa": "/home/kevin/bigdata-academico/entrega/docs/ESTRUCTURA_DEL_REPOSITORIO.md"
+  },
+  "alcance": "Validación documental, sintaxis e integridad de archivos. No se repitió la instalación ni se reiniciaron los servicios."
+}

@@ -1,0 +1,34 @@
+# Configuración privada y claves de acceso
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/id_rsa*
+**/id_ed25519*
+**/authorized_keys
+**/known_hosts
+
+# Archivos generados en Ubuntu durante el despliegue
+/auditoria/
+/estado/
+/entrega/
+/respaldos/
+/ARCHIVOS_VERIFICADOS.json
+infra/hadoop/cliente/
+infra/trino/config/
+
+# Entornos Python, cachés y archivos temporales
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.tmp*
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# infra/nodos/vm1.env, vm2.env y vm3.env son configuración pública.
+# Se conservan fuentes, datos sintéticos, muestras y evidencias académicas.
+

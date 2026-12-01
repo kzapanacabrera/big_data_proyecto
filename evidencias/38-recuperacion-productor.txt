@@ -1,0 +1,35 @@
+{"sesion": "LIVE-05dc02145e1f", "utc": "2026-12-01T15:51:33.327201+00:00", "eventos_generados": 221, "mensajes_confirmados": 232, "topic": "academico.eventos"}
+--
+%4|1796140886.255|REQTMOUT|rdkafka#producer-1| [thrd:10.77.36.13:9092/3]: 10.77.36.13:9092/3: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1796140887.270|REQTMOUT|rdkafka#producer-1| [thrd:10.77.36.11:9092/1]: 10.77.36.11:9092/1: Timed out ProduceRequest in flight (after 30073ms, timeout #0)
+%4|1796140887.270|REQTMOUT|rdkafka#producer-1| [thrd:10.77.36.11:9092/1]: 10.77.36.11:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+Traceback (most recent call last):
+  File "/app/generar_continuo.py", line 101, in ejecutar
+    confirmar()
+  File "/app/generar_continuo.py", line 63, in confirmar
+    raise RuntimeError(f"Mensajes pendientes: {pendientes}. Errores: {errores[:1]}")
+RuntimeError: Mensajes pendientes: 0. Errores: ['KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}']
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/generar_continuo.py", line 119, in <module>
+    ejecutar(args.servidores, args.topic, args.inscripciones, args.intervalo, args.duplicar_cada)
+  File "/app/generar_continuo.py", line 105, in ejecutar
+    confirmar()
+  File "/app/generar_continuo.py", line 63, in confirmar
+    raise RuntimeError(f"Mensajes pendientes: {pendientes}. Errores: {errores[:1]}")
+RuntimeError: Mensajes pendientes: 0. Errores: ['KafkaError{code=_MSG_TIMED_OUT,val=-192,str="Local: Message timed out"}']
+GENERADOR_ACTIVO LIVE-b11e42888376 topic=academico.eventos intervalo=0.5s
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:01:39.440050+00:00", "eventos_generados": 21, "mensajes_confirmados": 22, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:01:49.660075+00:00", "eventos_generados": 41, "mensajes_confirmados": 43, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:01:59.849565+00:00", "eventos_generados": 61, "mensajes_confirmados": 64, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:02:10.336061+00:00", "eventos_generados": 81, "mensajes_confirmados": 85, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:02:20.896488+00:00", "eventos_generados": 101, "mensajes_confirmados": 106, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:02:31.399649+00:00", "eventos_generados": 121, "mensajes_confirmados": 127, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:02:41.984144+00:00", "eventos_generados": 141, "mensajes_confirmados": 148, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:02:52.684757+00:00", "eventos_generados": 161, "mensajes_confirmados": 169, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:03:03.407169+00:00", "eventos_generados": 181, "mensajes_confirmados": 190, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:03:13.654282+00:00", "eventos_generados": 201, "mensajes_confirmados": 211, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:03:23.834543+00:00", "eventos_generados": 221, "mensajes_confirmados": 232, "topic": "academico.eventos"}
+{"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:03:34.584623+00:00", "eventos_generados": 241, "mensajes_confirmados": 253, "topic": "academico.eventos"}

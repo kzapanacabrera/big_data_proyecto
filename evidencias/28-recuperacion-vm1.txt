@@ -1,0 +1,13 @@
+Recuperación de VM1 después del reinicio
+
+Inicio de VM1: 2026-11-29 00:14:39
+/datanode | exited | unless-stopped
+/namenode | exited | unless-stopped
+/nodemanager | exited | unless-stopped
+/resourcemanager | exited | unless-stopped
+YARN: [('vm2', 'RUNNING'), ('10.77.36.13', 'RUNNING'), ('ubuntuserver', 'RUNNING')]
+http://10.77.36.11:9870/index.html | HTTP 200
+http://127.0.0.1:8090/health | HTTP 200
+http://10.77.36.11:8080/ui/ | HTTP 200
+STREAMING_ACTIVO 897fbe7d-5e85-43cc-8fa0-fb27d9b70584 topic=academico.eventos
+Verificado_UTC=2026-11-29T00:23:17Z

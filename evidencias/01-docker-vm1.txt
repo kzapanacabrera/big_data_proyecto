@@ -1,0 +1,8 @@
+Preparación guardada en /home/kevin/bigdata-academico
+ubuntuserver
+Docker Engine: 29.1.3
+Docker Compose version 2.40.3+ds1-0ubuntu1
+Contenedores activos: 0
+Prueba de ejecución:
+Hello from Docker!
+

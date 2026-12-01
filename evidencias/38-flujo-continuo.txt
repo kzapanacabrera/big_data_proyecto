@@ -1,0 +1,4 @@
+{"utc": "2026-12-01T15:59:36.096861+00:00", "productor": {"sesion": "LIVE-05dc02145e1f", "utc": "2026-12-01T15:59:26.588434+00:00", "eventos_generados": 1081, "mensajes_confirmados": 1135, "topic": "academico.eventos"}, "capas": {"mensajes_bronze": 1080, "unicos_silver": 1029, "ultimo_evento_gold": "2026-12-01 15:58:59.000 UTC", "eventos_gold_15_minutos": 1029}}
+
+{"utc": "2026-12-01T16:04:10.754939+00:00", "productor": {"sesion": "LIVE-b11e42888376", "utc": "2026-12-01T16:03:55.068522+00:00", "eventos_generados": 281, "mensajes_confirmados": 295, "topic": "academico.eventos"}, "capas": {"mensajes_bronze": 243, "unicos_silver": 232, "ultimo_evento_gold": "2026-12-01 16:03:29.000 UTC", "eventos_gold_15_minutos": 1450}}
+

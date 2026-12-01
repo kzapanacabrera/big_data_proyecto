@@ -1,0 +1,23 @@
+PUBLICADA academico.silver.estudiantes
+PUBLICADA academico.silver.materias
+PUBLICADA academico.silver.periodos
+PUBLICADA academico.silver.eventos
+PUBLICADA academico.silver.inscripciones
+PUBLICADA academico.gold.matricula_periodo
+PUBLICADA academico.gold.rendimiento_materia
+PUBLICADA academico.gold.asistencia_periodo
+PUBLICADA academico.gold.retencion_cohorte
+PUBLICADA academico.gold.riesgo_estudiantil
+26/11/28 23:12:00 INFO SparkContext: Successfully stopped SparkContext
+Consulta 1 | 5 filas
+Table
+["asistencia_periodo"]
+["matricula_periodo"]
+["rendimiento_materia"]
+["retencion_cohorte"]
+["riesgo_estudiantil"]
+Consultas ejecutadas: 1
+Consulta 1 | 1 filas
+eventos_silver
+[199368]
+Consultas ejecutadas: 1

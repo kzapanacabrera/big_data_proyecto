@@ -1,0 +1,49 @@
+materia_id,materia,carrera_id,nivel,creditos
+SIS001,Programación I,SIS,1,6
+SIS002,Matemática Discreta,SIS,1,3
+SIS003,Álgebra,SIS,1,3
+SIS004,Comunicación Académica,SIS,1,3
+SIS005,Programación II,SIS,2,6
+SIS006,Estructuras de Datos,SIS,2,6
+SIS007,Cálculo I,SIS,2,5
+SIS008,Arquitectura de Computadores,SIS,2,3
+SIS009,Bases de Datos,SIS,3,4
+SIS010,Estadística Aplicada,SIS,3,5
+SIS011,Redes I,SIS,3,3
+SIS012,Análisis de Sistemas,SIS,3,6
+SIS013,Ingeniería de Software,SIS,4,4
+SIS014,Sistemas Distribuidos,SIS,4,6
+SIS015,Redes II,SIS,4,5
+SIS016,Minería de Datos,SIS,4,5
+ADM001,Administración I,ADM,1,3
+ADM002,Matemática Financiera I,ADM,1,3
+ADM003,Contabilidad I,ADM,1,4
+ADM004,Comunicación Empresarial,ADM,1,6
+ADM005,Administración II,ADM,2,6
+ADM006,Matemática Financiera II,ADM,2,6
+ADM007,Contabilidad II,ADM,2,5
+ADM008,Microeconomía,ADM,2,4
+ADM009,Finanzas I,ADM,3,3
+ADM010,Costos,ADM,3,5
+ADM011,Estadística Empresarial,ADM,3,4
+ADM012,Mercadotecnia I,ADM,3,4
+ADM013,Finanzas II,ADM,4,6
+ADM014,Gestión del Talento,ADM,4,3
+ADM015,Investigación de Mercados,ADM,4,4
+ADM016,Operaciones,ADM,4,4
+IND001,Introducción a Ingeniería,IND,1,6
+IND002,Cálculo I,IND,1,6
+IND003,Física I,IND,1,5
+IND004,Dibujo Técnico,IND,1,5
+IND005,Cálculo II,IND,2,4
+IND006,Física II,IND,2,4
+IND007,Materiales,IND,2,5
+IND008,Probabilidad,IND,2,6
+IND009,Procesos Industriales,IND,3,5
+IND010,Estadística Industrial,IND,3,4
+IND011,Termodinámica,IND,3,3
+IND012,Logística,IND,3,4
+IND013,Control de Calidad,IND,4,4
+IND014,Gestión de Operaciones,IND,4,3
+IND015,Investigación Operativa,IND,4,3
+IND016,Seguridad Industrial,IND,4,3

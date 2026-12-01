@@ -1,0 +1,12 @@
+time="2026-11-28T22:42:06Z" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+Hive Metastore TCP 10.77.36.11:9083 disponible
+Tablas de catálogo Hive en PostgreSQL: 83
+SERVICE           STATUS                   PORTS
+datanode          Up 2 minutes             
+hive-metastore    Up 39 seconds            10000/tcp, 10.77.36.11:9083->9083/tcp, 10002/tcp
+kafka             Up 15 seconds            
+minio             Up 6 minutes             10.77.36.11:9000->9000/tcp, 127.0.0.1:9000-9001->9000-9001/tcp
+namenode          Up 3 minutes             
+nodemanager       Up 2 minutes             
+postgres          Up 6 minutes (healthy)   127.0.0.1:55432->5432/tcp
+resourcemanager   Up 3 minutes             

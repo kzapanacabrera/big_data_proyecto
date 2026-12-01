@@ -1,0 +1,13 @@
+Prueba de Spark Structured Streaming con dashboards abiertos
+
+STREAMING_ACTIVO 897fbe7d-5e85-43cc-8fa0-fb27d9b70584 topic=academico.eventos
+{"lote": "DEF-02c881aed891", "enviado_utc": "2026-11-28T23:54:20+00:00", "mensajes": 10, "eventos_unicos": 8, "ventana_utc": "2026-11-28 23:00:00"}
+10 eventos confirmados por Kafka en academico.eventos
+MICROLOTE 1: 10 mensajes Kafka
+0
+1
+Bronze mensajes [[10]]
+Silver tipo | eventos [["asistencia", 4], ["calificacion", 4]]
+Gold tipo | eventos | ausencias | promedio_nota [["asistencia", 4, 1, null], ["calificacion", 4, 0, 77.5]]
+Totales acumulados eventos_silver | filas_gold [[199376, 110]]
+Verificado_UTC=2026-11-28T23:58:24Z

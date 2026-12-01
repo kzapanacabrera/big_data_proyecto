@@ -1,0 +1,34 @@
+{
+  "archivos": {
+    "infra/ejecutar-spark-vm1.sh": "bb068c14eb553504a5913c9106dddd2426e8b1187307b1b0fca309d30fb77ef3",
+    "infra/kafka-cliente.Dockerfile": "8494635822ade7bc708575e7a7066036039acf889142bb2c86f99c9a894217ce",
+    "infra/minio.Dockerfile": "23fe8b693715daba0df0def23a618457f7e6d36d4a0649dd385a13f3960ac939",
+    "infra/desplegar-nodo.sh": "02bb983601bc38bd987afe8086b7f24f592cd1d1a45ecbd92e059758e991a4a0",
+    "infra/cargar-bronze.sh": "0b83c00cffba8ea0f8d060bdcd19cc1a279e2ee9dad2198cd2657f720a645372",
+    "infra/compose.vm1.yml": "e73553352fadf0b5b3f2a97270cb06b543668f854e869375c66e9867b3545401",
+    "infra/verificar-cluster.sh": "887fa700e09547b7e0689b31bf6ce7131d8b49c1b9d2eb8aae5b6d28212427c9",
+    "infra/arrancar-superset.sh": "b865799ec0f3fcbf2131b891ebda923dea294c0a3f9c353f404c552adcd219b1",
+    "infra/arrancar-vm1.sh": "b92edac4b3e7d4f0114079e79e4fa60de1990dd0c951d7da4111beaf298fe64b",
+    "infra/superset.Dockerfile": "d62a045454f00cf6756c2dd95766faa1a44ccf93486009d9c3ece885e4c7f1b8",
+    "infra/servicios-comunes.yml": "98189c90cd9780ef4f2d3463bd86277097200a9b032c20f30befd18e6e8cf28e",
+    "infra/red-cluster.sh": "0e3a2807a384dc4e5caa883062c3c327f9fdd0f2c44b4a2a474b17ce09435778",
+    "infra/hive.Dockerfile": "c74324ebe0d72c0ace24eaa180b89defc0038bdd457841c6e651046792c0bd5a",
+    "infra/hadoop/iniciar.sh": "8708e32356b6bb55f7a99ee3b4108d9a25aa75fc3920ee41ef9ccb68ff1ce534",
+    "infra/trino/preparar.sh": "a161ad953cb7970ec31779c4aff96213ddf1674e10a087e6639df7799bd243fb",
+    "infra/superset/iniciar.sh": "90eba2a112acb814f6363f18be8ae74d016c00c8f2745b535ac7b8e2b08c3c48",
+    "infra/nodos/vm1.env": "c81a92bd9957c3f0368829e4e77b7f561847cce362d98efdfa7a49d76b2fd87e",
+    "infra/hive/core-site.xml": "3fb55ecf5efb452e7c00cc5234b79f93ab009046491f3885c4f93129155eeeee",
+    "academico/generar.py": "cb10495741405192d5b9e5426c3433d72f0c4c0badf8517353899adea517c2bc",
+    "academico/consultas.sql": "9d210025d8f1117d7866ccda95560bada24693c7828c16631a5b3c7bcadaa082",
+    "academico/trino_consultar.py": "73c27ccf976517167475d099eecd07f1c777b6bc485a1a47fc591b2bad1e6cd6",
+    "academico/verificar.py": "267d09a1917b6565659d90adca9d5103adef50ef514c96900b5eb872f9118357",
+    "academico/kafka_eventos.py": "1e8c1e99f7e2bb7a17ce5e2a9d97a4763fea3264b66e461e4b540c1532cf0d6f",
+    "academico/eventos_defensa.py": "34ec21af82462de35ed0a8e625b706e878e3a448db7236350d2ff4921744256d",
+    "academico/spark_lotes.py": "105baa3a421743019028f965b0d9d8fd4c8ea444bb9566ce136deb5a97d1350e",
+    "academico/dashboards.py": "add62aaf1830f30286e25eb0615d91fafa21662f717a93d2a73f4c70cf8b595a",
+    "academico/spark_streaming.py": "8ffd640083e061e8ce7c477fbcc23934382ea894a3f8e7572791d3b0dfb3980b"
+  },
+  "diferencias_locales": [
+    "academico/spark_lotes.py"
+  ]
+}

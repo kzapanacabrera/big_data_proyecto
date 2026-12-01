@@ -1,0 +1,9 @@
+{
+  "bloques_bash_validos": 37,
+  "por_documento": {
+    "GUIA_INSTALACION_PASO_A_PASO.md": 34,
+    "README.md": 0,
+    "infra/README.md": 1,
+    "docs/ESTRUCTURA_DEL_REPOSITORIO.md": 2
+  }
+}

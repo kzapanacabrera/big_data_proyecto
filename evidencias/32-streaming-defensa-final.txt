@@ -1,0 +1,8 @@
+STREAMING_ACTIVO 897fbe7d-5e85-43cc-8fa0-fb27d9b70584 topic=academico.eventos
+{"lote": "DEF-461afadc4d73", "enviado_utc": "2026-11-29T18:34:33+00:00", "mensajes": 10, "eventos_unicos": 8, "ventana_utc": "2026-11-29 18:00:00"}
+10 eventos confirmados por Kafka en academico.eventos
+MICROLOTE 2: 10 mensajes Kafka
+Bronze mensajes [[10]]
+Silver tipo | eventos [["asistencia", 4], ["calificacion", 4]]
+Gold tipo | eventos | ausencias | promedio_nota [["asistencia", 4, 1, null], ["calificacion", 4, 0, 77.5]]
+Verificado_UTC=2026-11-29T18:35:46Z

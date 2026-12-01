@@ -1,0 +1,12 @@
+Versiones ejecutadas con Docker
+
+VM2
+Hadoop 3.4.2
+4.1.1
+
+
+VM3
+
+Hadoop 3.4.2
+4.1.1
+

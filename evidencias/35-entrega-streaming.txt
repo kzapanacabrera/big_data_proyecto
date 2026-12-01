@@ -1,0 +1,10 @@
+Tue Dec  1 01:25:33 UTC 2026
+bigdata-academico-streaming Up About a minute
+MICROLOTE 3: 40 mensajes Kafka
+  "sink" : {
+    "description" : "ForeachBatchSink",
+    "numOutputRows" : -1
+  }
+}
+26/12/01 01:25:20 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 30000 milliseconds, but spent 41136 milliseconds
+[[341547, 199408, 116]]

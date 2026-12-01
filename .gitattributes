@@ -1,0 +1,23 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.sql text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.xml text eol=lf
+*.env text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+# Conservar los bytes originales de fuentes, muestras y registros históricos.
+datos/** -text
+evidencias/** -text
+docs/configuracion-observada/** -text
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.zip binary
+*.parquet binary
+

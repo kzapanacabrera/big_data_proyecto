@@ -1,0 +1,532 @@
+{
+  "muestras": [
+    {
+      "utc": "2026-12-01T15:59:06.105Z",
+      "solicitudes": 7,
+      "texto": "Dashboards\nCharts\nDatasets\nSQL\nSettings\nActividad académica en vivo\nActividad académica en vivo\nPublished\nSistema Académico\n5 minutes ago\nEdit dashboard\n\nSigue la asistencia y las calificaciones de los últimos 15 minutos. El tablero se actualiza cada 30 segundos después de que Spark confirma cada microlote. La ventana temporal se expresa en UTC.\n\nFuente iceberg.gold.actividad_minuto · Actualización automática 30 segundos.\n\nEventos en 15 minutos\n972\nÚltimos 15 minutos\nAusentismo en vivo\n17.4%\nÚltimos 15 minutos\nNota media en vivo\n70.3\nÚltimos 15 minutos\nAprobación en vivo\n90.7%\nÚltimos 15 minutos\nEventos por minuto\nAusentismo por sede en vivo\nNota media por carrera en vivo",
+      "canvas": 3
+    },
+    {
+      "utc": "2026-12-01T15:59:41.572Z",
+      "solicitudes": 14,
+      "texto": "Dashboards\nCharts\nDatasets\nSQL\nSettings\nActividad académica en vivo\nActividad académica en vivo\nPublished\nSistema Académico\n5 minutes ago\nEdit dashboard\n\nSigue la asistencia y las calificaciones de los últimos 15 minutos. El tablero se actualiza cada 30 segundos después de que Spark confirma cada microlote. La ventana temporal se expresa en UTC.\n\nFuente iceberg.gold.actividad_minuto · Actualización automática 30 segundos.\n\nEventos en 15 minutos\n1,029\nÚltimos 15 minutos\nAusentismo en vivo\n17.4%\nÚltimos 15 minutos\nNota media en vivo\n70.4\nÚltimos 15 minutos\nAprobación en vivo\n91.0%\nÚltimos 15 minutos\nEventos por minuto\nAusentismo por sede en vivo\nNota media por carrera en vivo",
+      "canvas": 3
+    },
+    {
+      "utc": "2026-12-01T16:00:17.074Z",
+      "solicitudes": 21,
+      "texto": "Dashboards\nCharts\nDatasets\nSQL\nSettings\nActividad académica en vivo\nActividad académica en vivo\nPublished\nSistema Académico\n5 minutes ago\nEdit dashboard\n\nSigue la asistencia y las calificaciones de los últimos 15 minutos. El tablero se actualiza cada 30 segundos después de que Spark confirma cada microlote. La ventana temporal se expresa en UTC.\n\nFuente iceberg.gold.actividad_minuto · Actualización automática 30 segundos.\n\nEventos en 15 minutos\n1,087\nÚltimos 15 minutos\nAusentismo en vivo\n17.2%\nÚltimos 15 minutos\nNota media en vivo\n70.4\nÚltimos 15 minutos\nAprobación en vivo\n91.4%\nÚltimos 15 minutos\nEventos por minuto\nAusentismo por sede en vivo\nNota media por carrera en vivo",
+      "canvas": 3
+    }
+  ],
+  "respuestas": [
+    {
+      "segundos": 9,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Eventos en 15 minutos": 972
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 10,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Nota media en vivo": 70.3173076923077
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 10,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Ausentismo en vivo": 0.17424242424242425
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 10,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Aprobación en vivo": 0.907051282051282
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 14,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "carrera_id": "ADM",
+              "Nota media en vivo": 71.3644859813084
+            },
+            {
+              "carrera_id": "IND",
+              "Nota media en vivo": 69.9578947368421
+            },
+            {
+              "carrera_id": "SIS",
+              "Nota media en vivo": 69.60909090909091
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 14,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "sede": "Santa Cruz",
+              "Ausentismo en vivo": 0.205607476635514
+            },
+            {
+              "sede": "Cochabamba",
+              "Ausentismo en vivo": 0.18604651162790697
+            },
+            {
+              "sede": "La Paz",
+              "Ausentismo en vivo": 0.17857142857142858
+            },
+            {
+              "sede": "El Alto",
+              "Ausentismo en vivo": 0.14634146341463414
+            },
+            {
+              "sede": "Sucre",
+              "Ausentismo en vivo": 0.1388888888888889
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 15,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "inicio": 1796140140000,
+              "Eventos en 15 minutos": 43
+            },
+            {
+              "inicio": 1796140200000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140260000,
+              "Eventos en 15 minutos": 113
+            },
+            {
+              "inicio": 1796140320000,
+              "Eventos en 15 minutos": 116
+            },
+            {
+              "inicio": 1796140380000,
+              "Eventos en 15 minutos": 114
+            },
+            {
+              "inicio": 1796140440000,
+              "Eventos en 15 minutos": 80
+            },
+            {
+              "inicio": 1796140500000,
+              "Eventos en 15 minutos": 105
+            },
+            {
+              "inicio": 1796140560000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140620000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140680000,
+              "Eventos en 15 minutos": 56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 38,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Eventos en 15 minutos": 1029
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 39,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Aprobación en vivo": 0.9099099099099099
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 39,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Ausentismo en vivo": 0.17385057471264367
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 40,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Nota media en vivo": 70.38138138138139
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 42,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "inicio": 1796140140000,
+              "Eventos en 15 minutos": 43
+            },
+            {
+              "inicio": 1796140200000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140260000,
+              "Eventos en 15 minutos": 113
+            },
+            {
+              "inicio": 1796140320000,
+              "Eventos en 15 minutos": 116
+            },
+            {
+              "inicio": 1796140380000,
+              "Eventos en 15 minutos": 114
+            },
+            {
+              "inicio": 1796140440000,
+              "Eventos en 15 minutos": 80
+            },
+            {
+              "inicio": 1796140500000,
+              "Eventos en 15 minutos": 105
+            },
+            {
+              "inicio": 1796140560000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140620000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140680000,
+              "Eventos en 15 minutos": 113
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 45,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "sede": "Santa Cruz",
+              "Ausentismo en vivo": 0.2072072072072072
+            },
+            {
+              "sede": "Cochabamba",
+              "Ausentismo en vivo": 0.18045112781954886
+            },
+            {
+              "sede": "La Paz",
+              "Ausentismo en vivo": 0.1724137931034483
+            },
+            {
+              "sede": "El Alto",
+              "Ausentismo en vivo": 0.15730337078651685
+            },
+            {
+              "sede": "Sucre",
+              "Ausentismo en vivo": 0.14285714285714285
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 45,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "carrera_id": "ADM",
+              "Nota media en vivo": 71.21052631578948
+            },
+            {
+              "carrera_id": "SIS",
+              "Nota media en vivo": 69.99159663865547
+            },
+            {
+              "carrera_id": "IND",
+              "Nota media en vivo": 69.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 69,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Eventos en 15 minutos": 1087
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 70,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Aprobación en vivo": 0.9137931034482759
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 70,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Ausentismo en vivo": 0.17185385656292287
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 70,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "Nota media en vivo": 70.44252873563218
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 73,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "inicio": 1796140140000,
+              "Eventos en 15 minutos": 43
+            },
+            {
+              "inicio": 1796140200000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140260000,
+              "Eventos en 15 minutos": 113
+            },
+            {
+              "inicio": 1796140320000,
+              "Eventos en 15 minutos": 116
+            },
+            {
+              "inicio": 1796140380000,
+              "Eventos en 15 minutos": 114
+            },
+            {
+              "inicio": 1796140440000,
+              "Eventos en 15 minutos": 80
+            },
+            {
+              "inicio": 1796140500000,
+              "Eventos en 15 minutos": 105
+            },
+            {
+              "inicio": 1796140560000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140620000,
+              "Eventos en 15 minutos": 115
+            },
+            {
+              "inicio": 1796140680000,
+              "Eventos en 15 minutos": 113
+            },
+            {
+              "inicio": 1796140740000,
+              "Eventos en 15 minutos": 58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 73,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "sede": "Santa Cruz",
+              "Ausentismo en vivo": 0.20869565217391303
+            },
+            {
+              "sede": "La Paz",
+              "Ausentismo en vivo": 0.17479674796747968
+            },
+            {
+              "sede": "Cochabamba",
+              "Ausentismo en vivo": 0.17142857142857143
+            },
+            {
+              "sede": "El Alto",
+              "Ausentismo en vivo": 0.15384615384615385
+            },
+            {
+              "sede": "Sucre",
+              "Ausentismo en vivo": 0.13953488372093023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segundos": 74,
+      "http": 200,
+      "datos": [
+        {
+          "status": "success",
+          "cached": null,
+          "data": [
+            {
+              "carrera_id": "ADM",
+              "Nota media en vivo": 71.42622950819673
+            },
+            {
+              "carrera_id": "SIS",
+              "Nota media en vivo": 69.98373983739837
+            },
+            {
+              "carrera_id": "IND",
+              "Nota media en vivo": 69.8252427184466
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

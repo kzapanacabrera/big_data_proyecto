@@ -1,0 +1,6 @@
+26/11/28 23:32:18 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.77.36.11:51912) with ID 2,  ResourceProfileId 0
+Pi is roughly 3.139273924092405
+26/11/28 23:32:22 INFO SparkContext: Successfully stopped SparkContext
+Aplicación application_1795907958005_0001
+Estado YARN: FINISHED | resultado SUCCEEDED | progreso 100.0 %
+ApplicationMaster: vm2:8042

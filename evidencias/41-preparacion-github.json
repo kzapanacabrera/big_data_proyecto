@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-12-01",
+  "repositorio": "https://github.com/kzapanacabrera/big_data_proyecto.git",
+  "remoto": "origin",
+  "rama": "main",
+  "estado_inicial_remoto": "Sin referencias publicadas en git ls-remote.",
+  "validaciones": [
+    "Inventario público correcto antes de preparar Git",
+    "Archivos privados y de ejecución excluidos",
+    "Revisión de archivos de texto, Word y paquetes sin coincidencias de credenciales literales detectadas"
+  ],
+  "alcance": "Preparación de la primera publicación. El commit publicado se comprueba con git rev-parse HEAD y git ls-remote origin refs/heads/main."
+}

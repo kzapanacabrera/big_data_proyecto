@@ -1,0 +1,15 @@
+Live datanodes (3):
+Name: 10.77.36.11:9866 (10.77.36.11)
+Hostname: 10.77.36.11
+Name: 10.77.36.12:9866 (10.77.36.12)
+Hostname: 10.77.36.12
+Name: 10.77.36.13:9866 (10.77.36.13)
+Hostname: 10.77.36.13
+Total Nodes:3
+2026-11-28 22:46:15 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at /10.77.36.11:8032
+Total Nodes:3
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+        vm2:8041	        RUNNING	         vm2:8042	                           0
+10.77.36.11:8041	        RUNNING	 10.77.36.11:8042	                           0
+10.77.36.13:8041	        RUNNING	 10.77.36.13:8042	                           0
+HDFS responde en el clúster académico

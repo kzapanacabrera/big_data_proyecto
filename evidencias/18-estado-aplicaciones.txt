@@ -1,0 +1,13 @@
+Superset /health: OK
+
+kafka-publicacion
+199368 eventos confirmados por Kafka en academico.eventos
+
+kafka-consumo
+
+spark-yarn-reintento
+
+spark-lotes
+Caused by: org.apache.thrift.TApplicationException: Invalid method name: 'get_table'
+	at org.apache.hadoop.hive.metastore.api.ThriftHiveMetastore$Client.recv_get_table(ThriftHiveMetastore.java:1514)
+	at org.apache.hadoop.hive.metastore.api.ThriftHiveMetastore$Client.get_table(ThriftHiveMetastore.java:1500)

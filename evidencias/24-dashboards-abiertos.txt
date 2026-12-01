@@ -1,0 +1,7 @@
+Superset | Dashboards reales en navegador
+Apertura UTC: 2026-11-28T23:50:36Z
+matricula | Matrícula académica | canvas visible | HTTP gráfico [200]
+rendimiento | Rendimiento académico | canvas visible | HTTP gráfico [200]
+asistencia | Asistencia académica | canvas visible | HTTP gráfico [200]
+retencion | Retención académica | canvas visible | HTTP gráfico [200]
+Los cuatro tableros estuvieron abiertos durante la publicación y la verificación del streaming. Recarga UTC: 2026-11-28T23:59:29Z

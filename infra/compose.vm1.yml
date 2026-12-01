@@ -1,0 +1,116 @@
+name: bigdata-academico
+
+services:
+  namenode:
+    extends: {file: servicios-comunes.yml, service: hadoop}
+    command: ["namenode"]
+    volumes:
+      - hdfs-name:/project-data
+
+  datanode:
+    extends: {file: servicios-comunes.yml, service: hadoop}
+    command: ["datanode"]
+    volumes:
+      - hdfs-data:/project-data
+
+  resourcemanager:
+    extends: {file: servicios-comunes.yml, service: hadoop}
+    command: ["resourcemanager"]
+
+  nodemanager:
+    extends: {file: servicios-comunes.yml, service: hadoop}
+    command: ["nodemanager"]
+    volumes:
+      - yarn-data:/project-data
+
+  kafka:
+    extends: {file: servicios-comunes.yml, service: kafka}
+
+  trino:
+    extends: {file: servicios-comunes.yml, service: trino}
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: metastore_compat
+      POSTGRES_USER: hive
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Configura POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U hive -d metastore_compat"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  minio:
+    image: bigdata-academico/minio:2025-09-07
+    build:
+      context: .
+      dockerfile: minio.Dockerfile
+    restart: unless-stopped
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Configura MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Configura MINIO_ROOT_PASSWORD}
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "${NODE_IP}:9000:9000"
+      - "127.0.0.1:9001:9001"
+    volumes:
+      - minio:/data
+
+  hive-metastore:
+    image: bigdata-academico/hive-metastore:4.0.0
+    build:
+      context: .
+      dockerfile: hive.Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "${NODE_IP}:9083:9083"
+    volumes:
+      - ./hive/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+    environment:
+      SERVICE_NAME: metastore
+      DB_DRIVER: postgres
+      HADOOP_OPTIONAL_TOOLS: hadoop-aws
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Configura MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Configura MINIO_ROOT_PASSWORD}
+      HADOOP_HEAPSIZE_MAX: "512"
+      SERVICE_OPTS: >-
+        -Djavax.jdo.option.ConnectionDriverName=org.postgresql.Driver
+        -Djavax.jdo.option.ConnectionURL=jdbc:postgresql://postgres:5432/metastore_compat
+        -Djavax.jdo.option.ConnectionUserName=hive
+        -Djavax.jdo.option.ConnectionPassword=${POSTGRES_PASSWORD}
+        -Dhive.metastore.warehouse.dir=file:///opt/hive/data/warehouse
+
+  superset:
+    image: bigdata-academico/superset:5.0.0
+    build:
+      context: .
+      dockerfile: superset.Dockerfile
+    restart: unless-stopped
+    entrypoint: ["bash", "/app/academico/iniciar.sh"]
+    ports:
+      - "127.0.0.1:8090:8088"
+    environment:
+      SUPERSET_SECRET_KEY: ${SUPERSET_SECRET_KEY:-}
+      SUPERSET_PASSWORD: ${SUPERSET_PASSWORD:-}
+    volumes:
+      - ./superset/iniciar.sh:/app/academico/iniciar.sh:ro
+      - superset:/app/superset_home
+
+volumes:
+  hdfs-name:
+  hdfs-data:
+  yarn-data:
+  kafka:
+  postgres:
+  minio:
+  superset:

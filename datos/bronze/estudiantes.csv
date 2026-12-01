@@ -1,0 +1,721 @@
+estudiante_id,nombre,apellidos,sede,carrera_id,cohorte
+E00001,Florencia,Carrero Cadena,El Alto,IND,2026-1
+E00002,Aldo,Orta Orellana,La Paz,IND,2025-1
+E00003,Arcelia,Ulibarri Báez,El Alto,IND,2025-1
+E00004,Miguel Ángel,Muñoz Caldera,Santa Cruz,SIS,2026-1
+E00005,Sofía,Saldaña Espinal,Santa Cruz,IND,2025-1
+E00006,Ilse,Jasso Murillo,Santa Cruz,SIS,2025-1
+E00007,Olga,Arredondo Suárez,La Paz,SIS,2025-1
+E00008,Gerónimo,Gaytán Patiño,La Paz,IND,2025-2
+E00009,Diana,Peres Mojica,El Alto,IND,2025-1
+E00010,Jesús,Briseño Mercado,El Alto,SIS,2026-1
+E00011,Rocío,Garica Esquibel,El Alto,SIS,2025-2
+E00012,Dulce María,Anguiano Colón,El Alto,SIS,2026-2
+E00013,José Emilio,Ocampo Ocasio,La Paz,IND,2025-2
+E00014,Rafaél,Marín Garibay,La Paz,ADM,2025-1
+E00015,Mauricio,Ulibarri Santillán,La Paz,IND,2025-1
+E00016,René,Rodríquez Niño,Santa Cruz,IND,2025-2
+E00017,Luis Miguel,Bañuelos Espinal,Cochabamba,IND,2025-1
+E00018,Maximiliano,Briones Batista,Santa Cruz,ADM,2025-1
+E00019,Eric,Cadena Villegas,Sucre,ADM,2025-1
+E00020,Ariadna,Carrero Aguilar,El Alto,ADM,2026-1
+E00021,Celia,Aguilar Lucero,Cochabamba,ADM,2025-1
+E00022,Pamela,Páez Zelaya,La Paz,SIS,2025-2
+E00023,Mariana,Negrón Mejía,Sucre,ADM,2026-2
+E00024,Jesús,Armendáriz Garay,Cochabamba,ADM,2025-2
+E00025,Felix,Trejo Frías,El Alto,SIS,2025-2
+E00026,María Teresa,Zelaya Gamez,Cochabamba,ADM,2026-1
+E00027,Camila,Tijerina Venegas,El Alto,IND,2025-1
+E00028,Delia,Zúñiga Ozuna,Santa Cruz,IND,2025-1
+E00029,Ilse,Arreola Negrón,La Paz,SIS,2026-1
+E00030,Aida,Arreola Valenzuela,Cochabamba,SIS,2026-2
+E00031,Concepción,Posada Reynoso,La Paz,IND,2025-1
+E00032,Clemente,Aranda Posada,Santa Cruz,IND,2025-2
+E00033,Gloria,Escalante Bañuelos,La Paz,SIS,2025-2
+E00034,Concepción,Saldaña Baeza,La Paz,IND,2025-1
+E00035,Uriel,Zamudio Irizarry,El Alto,SIS,2026-2
+E00036,Daniela,Cazares Meléndez,Cochabamba,IND,2025-1
+E00037,Inés,Arenas Archuleta,La Paz,ADM,2025-1
+E00038,Ernesto,Concepción Téllez,El Alto,SIS,2025-2
+E00039,Elvia,Carbajal Anguiano,La Paz,SIS,2026-2
+E00040,Cristobal,Frías Lucero,El Alto,IND,2025-1
+E00041,Andrea,Ruelas Montenegro,El Alto,ADM,2025-1
+E00042,Jacinto,Botello Moya,El Alto,ADM,2025-2
+E00043,Úrsula,Pabón Tirado,El Alto,ADM,2026-1
+E00044,Nicolás,Rascón Zamudio,El Alto,IND,2025-1
+E00045,Cristal,Varela Alba,Santa Cruz,SIS,2026-1
+E00046,Elias,Sotelo Quintana,Santa Cruz,IND,2025-1
+E00047,Jaime,Salinas Bermúdez,Cochabamba,IND,2026-1
+E00048,Amalia,Tamayo Barraza,La Paz,ADM,2025-1
+E00049,José Carlos,Barrios Bañuelos,El Alto,IND,2025-1
+E00050,Linda,Tamez Barajas,Cochabamba,ADM,2025-1
+E00051,Frida,Rubio Sevilla,El Alto,SIS,2025-1
+E00052,Cristal,Zavala Sánchez,La Paz,ADM,2025-2
+E00053,Mónica,Riojas Salcido,El Alto,ADM,2025-2
+E00054,Evelio,Ocasio Correa,Sucre,ADM,2026-2
+E00055,Manuel,Chapa Guardado,El Alto,SIS,2025-1
+E00056,Olga,Preciado Garza,El Alto,SIS,2026-2
+E00057,Esparta,Cavazos Merino,La Paz,IND,2025-1
+E00058,Silvano,Yáñez Flores,El Alto,IND,2025-2
+E00059,Lucas,Villa Jurado,Cochabamba,IND,2025-1
+E00060,Rosalia,Becerra Alvarado,Santa Cruz,ADM,2025-2
+E00061,Mayte,Porras Quiñones,Santa Cruz,IND,2026-2
+E00062,Miguel Ángel,Téllez Jiménez,El Alto,SIS,2025-1
+E00063,Martha,Villarreal Lozano,El Alto,IND,2025-1
+E00064,Cynthia,Marroquín Cortez,Cochabamba,ADM,2025-1
+E00065,Pilar,Torres Villegas,La Paz,IND,2025-1
+E00066,Rafaél,Montaño Cardenas,La Paz,ADM,2026-2
+E00067,José María,Patiño Godínez,Cochabamba,SIS,2026-1
+E00068,Magdalena,Cepeda Manzanares,Cochabamba,IND,2025-2
+E00069,José Emilio,Sauceda Solorio,Cochabamba,ADM,2026-2
+E00070,Vicente,Toledo Calvillo,La Paz,SIS,2026-2
+E00071,Marcela,Laureano Figueroa,El Alto,SIS,2025-1
+E00072,Margarita,Quiroz Briseño,La Paz,ADM,2026-1
+E00073,Jacobo,Montañez Acuña,El Alto,ADM,2026-1
+E00074,Gloria,Franco Jimínez,La Paz,ADM,2025-2
+E00075,Rodrigo,Carmona Echeverría,Santa Cruz,IND,2026-2
+E00076,Adela,Cedillo Jasso,El Alto,IND,2025-1
+E00077,Mónica,Matías Lira,El Alto,ADM,2025-1
+E00078,Susana,Zarate Fierro,Sucre,ADM,2025-1
+E00079,Luz,Salinas Trujillo,Sucre,SIS,2026-1
+E00080,Helena,Paz Velasco,La Paz,IND,2025-1
+E00081,Ricardo,Collazo Mota,Santa Cruz,IND,2025-2
+E00082,Irene,Cotto Castellanos,La Paz,SIS,2025-1
+E00083,Óliver,Báez Aguirre,El Alto,SIS,2025-1
+E00084,Esther,Anguiano Rodríguez,La Paz,ADM,2025-2
+E00085,Israel,Irizarry Matos,La Paz,ADM,2025-1
+E00086,Adán,Orozco de Anda,La Paz,ADM,2025-2
+E00087,Rodrigo,Madrigal Cintrón,La Paz,ADM,2025-2
+E00088,Esperanza,Zepeda Quiñones,Sucre,IND,2026-1
+E00089,Flavio,Villalpando Mercado,La Paz,ADM,2025-1
+E00090,César,Rosado Menchaca,Sucre,IND,2025-1
+E00091,Germán,Sierra Cruz,La Paz,IND,2026-2
+E00092,Lucas,Abreu Ledesma,Cochabamba,IND,2025-1
+E00093,Jacinto,Espinosa Granado,La Paz,SIS,2025-1
+E00094,Isabela,Ponce Montero,El Alto,SIS,2026-1
+E00095,Isabel,Velasco Patiño,La Paz,IND,2025-2
+E00096,Santiago,Abrego Oquendo,Cochabamba,IND,2025-1
+E00097,Débora,Córdova Sotelo,El Alto,IND,2026-2
+E00098,Pascual,Munguía Sarabia,Cochabamba,ADM,2025-1
+E00099,Beatriz,Gonzales Estévez,La Paz,SIS,2026-1
+E00100,Marisol,Bahena Aguayo,Cochabamba,IND,2026-1
+E00101,Miguel,Vera Paz,Santa Cruz,IND,2025-1
+E00102,Emilio,Esquibel Escalante,Sucre,SIS,2026-2
+E00103,Marisol,Collado Casillas,El Alto,SIS,2026-1
+E00104,Raúl,Godoy Carbajal,La Paz,IND,2025-1
+E00105,Isabel,Limón Valles,La Paz,IND,2026-1
+E00106,Linda,Villa Aguilar,La Paz,SIS,2025-1
+E00107,Gabriela,Salcedo Olivárez,El Alto,IND,2025-1
+E00108,José Emilio,Orosco Cabrera,La Paz,ADM,2025-2
+E00109,Claudio,Heredia Figueroa,La Paz,SIS,2026-1
+E00110,Ernesto,Roque Ozuna,La Paz,ADM,2025-2
+E00111,Luis,Piña Medrano,La Paz,IND,2026-1
+E00112,Angélica,Posada Rojas,El Alto,ADM,2026-1
+E00113,Lorenzo,Gollum Corral,La Paz,IND,2026-1
+E00114,Abril,Hernandes Rendón,La Paz,IND,2025-1
+E00115,Zeferino,Ozuna Cervantes,Cochabamba,IND,2025-2
+E00116,Hermelinda,Almonte Fuentes,Santa Cruz,ADM,2026-2
+E00117,Marisol,Cervántez Uribe,El Alto,SIS,2025-1
+E00118,Yuridia,Valdez Gastélum,La Paz,ADM,2026-1
+E00119,Tania,Santillán Alarcón,Santa Cruz,IND,2026-2
+E00120,Teodoro,Valladares Sotelo,El Alto,SIS,2025-1
+E00121,Sara,Ponce Barreto,El Alto,IND,2025-1
+E00122,Mauricio,Sanabria Montañez,La Paz,ADM,2025-1
+E00123,Alejandro,Mora Rojas,La Paz,ADM,2026-1
+E00124,Felix,Carrión Castañeda,Santa Cruz,SIS,2025-1
+E00125,Modesto,Aranda Ybarra,El Alto,IND,2025-1
+E00126,Esteban,Rincón Portillo,La Paz,IND,2025-2
+E00127,Laura,Granados Olmos,Sucre,SIS,2026-2
+E00128,Gabriel,Zúñiga Pantoja,Cochabamba,ADM,2025-2
+E00129,Aurelio,Zapata Barrios,Santa Cruz,IND,2025-1
+E00130,Irene,Casas Quesada,Cochabamba,IND,2026-2
+E00131,Ignacio,Villegas de Anda,La Paz,IND,2026-1
+E00132,María Elena,Alfaro Monroy,Cochabamba,ADM,2025-1
+E00133,Amelia,Ballesteros Medina,Santa Cruz,SIS,2025-2
+E00134,Jesús,Lucero Ruelas,El Alto,IND,2025-1
+E00135,Noelia,Jurado Tejada,Cochabamba,ADM,2025-1
+E00136,Ricardo,Ávalos Luevano,La Paz,SIS,2025-1
+E00137,Yeni,Guajardo Sanabria,El Alto,SIS,2025-1
+E00138,Timoteo,Carrera Lira,Santa Cruz,ADM,2025-2
+E00139,Teodoro,López Ruelas,Cochabamba,IND,2025-1
+E00140,Francisco Javier,Pabón Oquendo,El Alto,IND,2026-1
+E00141,Javier,Cardenas Miramontes,El Alto,IND,2025-1
+E00142,Jaime,Sanches Alarcón,Cochabamba,SIS,2025-1
+E00143,Julio,Valverde Candelaria,La Paz,IND,2025-1
+E00144,Judith,Campos de Jesús,El Alto,ADM,2026-1
+E00145,Pablo,Bernal Soliz,Santa Cruz,SIS,2026-1
+E00146,Víctor,Báez Narváez,Cochabamba,ADM,2026-1
+E00147,Bernardo,Ochoa Dueñas,Santa Cruz,IND,2025-2
+E00148,Wendolin,Zavala Camarillo,El Alto,SIS,2026-1
+E00149,Joaquín,Verdugo Cuellar,El Alto,SIS,2025-2
+E00150,Tania,Bustamante Valverde,El Alto,ADM,2025-2
+E00151,Gabriel,Matos Carrero,La Paz,SIS,2026-1
+E00152,José,Abrego Montoya,La Paz,SIS,2025-1
+E00153,Espartaco,Serrano Tamayo,La Paz,SIS,2025-2
+E00154,Zeferino,Franco Pulido,Santa Cruz,ADM,2025-1
+E00155,Delia,de la Crúz Archuleta,El Alto,IND,2026-2
+E00156,Aida,Rolón Benítez,La Paz,SIS,2025-1
+E00157,Yeni,Durán Ochoa,Sucre,ADM,2025-1
+E00158,Jesús,Rojas Bañuelos,El Alto,IND,2025-2
+E00159,Elena,Nieto Carrillo,El Alto,ADM,2025-1
+E00160,María del Carmen,Ceja Mares,Cochabamba,IND,2026-2
+E00161,Berta,Villaseñor Hurtado,La Paz,ADM,2025-1
+E00162,Sandra,Ávalos Elizondo,La Paz,IND,2026-1
+E00163,Zacarías,Palacios Miramontes,El Alto,SIS,2025-1
+E00164,Socorro,Muro Olivas,La Paz,ADM,2025-1
+E00165,Cristal,Tirado Guevara,El Alto,ADM,2026-2
+E00166,Rocío,Parra Oquendo,El Alto,IND,2025-1
+E00167,Marcela,Rosario Estévez,El Alto,IND,2026-1
+E00168,José Eduardo,Porras Tijerina,Santa Cruz,SIS,2025-1
+E00169,Cynthia,Fajardo Soto,Sucre,IND,2025-1
+E00170,Horacio,Baeza Guerra,Santa Cruz,SIS,2025-1
+E00171,Pablo,Riojas Salcido,La Paz,SIS,2025-1
+E00172,Jaqueline,Tirado Sosa,La Paz,IND,2025-1
+E00173,Itzel,Ozuna Merino,Santa Cruz,SIS,2026-2
+E00174,Estefanía,Sandoval Castillo,Cochabamba,ADM,2026-1
+E00175,Itzel,Henríquez Cotto,La Paz,SIS,2025-1
+E00176,Mitzy,Padrón Osorio,El Alto,SIS,2025-2
+E00177,Dulce María,Sarabia Puente,La Paz,SIS,2025-1
+E00178,Bernabé,Griego Domínguez,La Paz,SIS,2025-2
+E00179,Luis Miguel,Pacheco Alva,Cochabamba,ADM,2025-2
+E00180,Miriam,Mondragón Razo,Cochabamba,ADM,2026-1
+E00181,Cristian,Paz Valdivia,La Paz,SIS,2026-1
+E00182,Ilse,Rivera Laureano,El Alto,SIS,2026-1
+E00183,Marco Antonio,Collazo Arevalo,La Paz,IND,2026-2
+E00184,Nicolás,Mena Ríos,El Alto,IND,2026-2
+E00185,Adalberto,Razo Frías,La Paz,IND,2026-1
+E00186,Ignacio,Galindo Sevilla,La Paz,ADM,2025-2
+E00187,Hermelinda,Aparicio Solano,La Paz,SIS,2025-2
+E00188,Vanesa,Orozco Villaseñor,Cochabamba,SIS,2026-2
+E00189,Ramón,Alonzo Hurtado,El Alto,IND,2025-1
+E00190,Abraham,Vega Cedillo,Cochabamba,IND,2025-2
+E00191,Hermelinda,Ruelas Pacheco,La Paz,ADM,2025-1
+E00192,Linda,Briones Madera,El Alto,ADM,2025-1
+E00193,Horacio,Morales Magaña,El Alto,SIS,2025-1
+E00194,Oswaldo,Peña Corona,La Paz,SIS,2026-1
+E00195,Eloisa,Abrego Arteaga,Santa Cruz,ADM,2025-1
+E00196,Sonia,Calvillo Espinosa,La Paz,SIS,2025-1
+E00197,Cynthia,Colunga Segovia,El Alto,IND,2026-2
+E00198,Carolina,Portillo Blanco,La Paz,SIS,2025-2
+E00199,Cecilia,Cortés Orosco,La Paz,IND,2025-2
+E00200,Camilo,Luevano Cordero,Santa Cruz,IND,2025-2
+E00201,Beatriz,Arenas Pedroza,Santa Cruz,SIS,2025-2
+E00202,Anabel,Olmos Centeno,Santa Cruz,SIS,2025-1
+E00203,Ángela,Villagómez Candelaria,El Alto,ADM,2026-1
+E00204,Yolanda,Pérez Alonso,Cochabamba,ADM,2025-2
+E00205,Rodolfo,Arenas Trujillo,La Paz,ADM,2026-1
+E00206,Victoria,Rojo Concepción,La Paz,ADM,2026-1
+E00207,Karina,Reynoso Rosario,El Alto,IND,2026-2
+E00208,Alejandra,Perea Cano,La Paz,SIS,2025-1
+E00209,María Eugenia,Ceja León,La Paz,ADM,2025-1
+E00210,Gustavo,Báez Rolón,Cochabamba,SIS,2025-1
+E00211,Marisela,Reyes Palomino,Cochabamba,ADM,2025-1
+E00212,Dolores,Valentín Beltrán,Santa Cruz,SIS,2025-1
+E00213,Bruno,Granados Gaona,Cochabamba,ADM,2025-1
+E00214,Martín,Escobar Corral,El Alto,SIS,2025-1
+E00215,Alfonso,Salgado Pérez,El Alto,IND,2025-2
+E00216,Javier,Lugo Saavedra,La Paz,SIS,2026-2
+E00217,Clara,de Anda Saiz,Santa Cruz,SIS,2025-2
+E00218,Sergio,Loera Jimínez,Sucre,SIS,2025-1
+E00219,Victoria,Cervantes Salinas,La Paz,ADM,2026-2
+E00220,Javier,Bustos Pulido,Sucre,IND,2025-1
+E00221,Alonso,Salgado Vega,La Paz,IND,2025-1
+E00222,Wendolin,Bétancourt Sisneros,La Paz,ADM,2025-1
+E00223,Octavio,Montalvo Villegas,La Paz,ADM,2026-1
+E00224,Alta  Gracia,García Ulloa,Cochabamba,SIS,2026-2
+E00225,Sergio,Casanova Arce,La Paz,SIS,2026-2
+E00226,María Elena,Ordóñez Ramón,La Paz,IND,2025-1
+E00227,Esperanza,Arce Rodríguez,Cochabamba,ADM,2025-2
+E00228,Augusto,Ochoa Cortez,La Paz,IND,2026-1
+E00229,Angélica,Yáñez Sisneros,El Alto,ADM,2025-2
+E00230,Socorro,Tijerina Romero,Cochabamba,IND,2025-2
+E00231,René,Alarcón Vela,Cochabamba,SIS,2025-1
+E00232,Barbara,Téllez Villalobos,El Alto,ADM,2025-2
+E00233,Gabino,Valencia Baca,La Paz,SIS,2025-2
+E00234,Paulina,Mojica Portillo,La Paz,SIS,2025-2
+E00235,Karla,Bermúdez Granado,Cochabamba,SIS,2025-2
+E00236,Susana,Serna Botello,El Alto,SIS,2025-1
+E00237,José Emilio,Negrón Navarro,El Alto,SIS,2025-1
+E00238,Verónica,Valentín Trujillo,La Paz,IND,2025-2
+E00239,Rocío,Carvajal Gaytán,El Alto,IND,2026-2
+E00240,Paulina,Reséndez Salazar,El Alto,SIS,2026-2
+E00241,Pamela,Medrano Galindo,El Alto,ADM,2025-1
+E00242,Horacio,Salinas Segura,La Paz,ADM,2025-1
+E00243,Silvano,Flórez Espinoza,El Alto,ADM,2025-1
+E00244,Octavio,Valadez Haro,El Alto,IND,2025-2
+E00245,María José,Cervantes Chávez,El Alto,ADM,2025-2
+E00246,Gilberto,Maya Pabón,El Alto,IND,2025-1
+E00247,Jacobo,Treviño Mireles,Cochabamba,IND,2025-2
+E00248,Marco Antonio,Valdez Tijerina,Santa Cruz,ADM,2025-1
+E00249,Lourdes,Terrazas Vergara,La Paz,SIS,2026-1
+E00250,Gabino,Rojo Jaime,La Paz,ADM,2025-1
+E00251,Gabriela,Lerma Vázquez,El Alto,SIS,2025-2
+E00252,Gerardo,Ávalos Balderas,El Alto,ADM,2025-1
+E00253,Mario,Ochoa Pacheco,Santa Cruz,IND,2025-1
+E00254,Úrsula,Morales Toro,Sucre,ADM,2025-2
+E00255,David,Marroquín Ballesteros,El Alto,ADM,2026-2
+E00256,Soledad,Huerta Mendoza,El Alto,ADM,2026-1
+E00257,Modesto,Corona Aragón,Cochabamba,SIS,2026-1
+E00258,Raquel,Cardenas Pichardo,La Paz,SIS,2025-2
+E00259,Violeta,Gallegos Gutiérrez,El Alto,IND,2026-2
+E00260,Sergio,Arredondo Botello,El Alto,SIS,2026-2
+E00261,Francisco,Prieto Negrón,Santa Cruz,SIS,2025-2
+E00262,Esteban,Escalante Tello,Sucre,ADM,2026-2
+E00263,Mayte,Ledesma Padilla,Sucre,ADM,2025-2
+E00264,Liliana,Saiz Manzanares,La Paz,SIS,2025-1
+E00265,Gerónimo,Fonseca Maldonado,Santa Cruz,SIS,2025-1
+E00266,José María,Acuña Durán,Cochabamba,SIS,2026-1
+E00267,Dulce,Solano Mondragón,La Paz,SIS,2026-2
+E00268,Luisa,Reyna Quintana,El Alto,ADM,2025-1
+E00269,Gerónimo,Niño Lerma,El Alto,SIS,2025-1
+E00270,Rolando,Carrasco Salinas,Santa Cruz,ADM,2025-1
+E00271,Gustavo,Muñiz Perea,La Paz,ADM,2026-1
+E00272,Esperanza,Guillen Almaraz,La Paz,SIS,2026-1
+E00273,Serafín,Salinas Iglesias,Cochabamba,IND,2025-1
+E00274,Abraham,Escobar Huerta,La Paz,SIS,2026-1
+E00275,Arturo,Blanco Téllez,Cochabamba,ADM,2025-1
+E00276,Maximiliano,Negrete Rascón,El Alto,IND,2026-1
+E00277,Abril,Torres Herrera,La Paz,SIS,2025-1
+E00278,Mauro,Solano Terrazas,Santa Cruz,IND,2025-1
+E00279,Pedro,Vásquez Guardado,La Paz,ADM,2025-2
+E00280,Alfonso,Jáquez Estrada,La Paz,ADM,2025-1
+E00281,Leonardo,Mata Loya,El Alto,SIS,2025-2
+E00282,Yolanda,Olivárez Maya,La Paz,SIS,2026-1
+E00283,Zacarías,Rodríguez Carrera,La Paz,ADM,2025-1
+E00284,Alfonso,Segovia Pelayo,Sucre,SIS,2025-1
+E00285,Liliana,Perales Laureano,El Alto,SIS,2025-1
+E00286,Guillermina,Valdez Jurado,La Paz,SIS,2025-2
+E00287,Homero,Rodrígez Leyva,El Alto,ADM,2025-1
+E00288,Luisa,Lomeli Laureano,El Alto,SIS,2025-1
+E00289,Isaac,Olivárez Robledo,Cochabamba,SIS,2025-1
+E00290,Mayte,Marrero Lozano,El Alto,SIS,2025-2
+E00291,Alma,Marrero Ochoa,Cochabamba,IND,2026-1
+E00292,Ana,Calvillo Arevalo,Cochabamba,ADM,2026-1
+E00293,Diego,de Anda Aguilar,La Paz,SIS,2025-1
+E00294,Micaela,Bonilla Alarcón,La Paz,IND,2025-2
+E00295,Carolina,Benavídez Zapata,El Alto,IND,2025-1
+E00296,Luisa,Serna Tafoya,Cochabamba,IND,2025-1
+E00297,Alvaro,Leal Razo,La Paz,ADM,2025-1
+E00298,Barbara,Munguía Castillo,Santa Cruz,IND,2025-2
+E00299,Porfirio,Montero Benavides,El Alto,ADM,2025-2
+E00300,Esteban,Aguilar Padilla,El Alto,IND,2025-1
+E00301,Isabel,Zamudio Acuña,Cochabamba,IND,2025-2
+E00302,Abigail,Mesa Piña,Cochabamba,ADM,2025-1
+E00303,Vanesa,Murillo Guillen,La Paz,ADM,2026-1
+E00304,Marco Antonio,Montez Cuellar,El Alto,IND,2025-1
+E00305,Eduardo,Balderas Valdivia,La Paz,ADM,2025-1
+E00306,Alfredo,Segovia Montes,La Paz,IND,2025-1
+E00307,Linda,de la Fuente Escamilla,La Paz,ADM,2026-1
+E00308,Ana,Cabrera Alva,El Alto,ADM,2026-1
+E00309,Gregorio,Quintana Rojo,La Paz,IND,2026-2
+E00310,Jorge,Archuleta Carrera,La Paz,IND,2025-2
+E00311,Raquel,Gonzales Baca,La Paz,IND,2026-2
+E00312,Felix,Lovato Chapa,Cochabamba,SIS,2026-2
+E00313,Marisol,Medina Vega,Santa Cruz,ADM,2025-2
+E00314,Georgina,Barreto Guzmán,Sucre,SIS,2025-1
+E00315,Juan,Prieto Marín,La Paz,ADM,2025-1
+E00316,Dolores,Gaona Ayala,El Alto,ADM,2026-1
+E00317,Óliver,Collado Bahena,La Paz,ADM,2025-1
+E00318,Berta,Tijerina Brito,La Paz,IND,2025-1
+E00319,Uriel,Zarate Roybal,La Paz,SIS,2026-2
+E00320,Celia,Durán Nava,La Paz,ADM,2025-1
+E00321,Asunción,Madrid Núñez,La Paz,ADM,2025-1
+E00322,Gonzalo,Galarza Vanegas,La Paz,IND,2025-1
+E00323,Nicolás,Ceja del Río,Sucre,IND,2025-1
+E00324,Diana,Tovar Escamilla,Cochabamba,SIS,2026-2
+E00325,Aldonza,Esquivel Irizarry,El Alto,ADM,2026-2
+E00326,Diego,Peña Paz,El Alto,IND,2025-2
+E00327,Trinidad,Padrón Centeno,El Alto,ADM,2025-2
+E00328,Sandra,Almanza Montero,Sucre,ADM,2025-2
+E00329,Isaac,Morales Anguiano,Cochabamba,IND,2025-2
+E00330,Flavio,Gonzales Matías,Cochabamba,IND,2025-1
+E00331,Florencia,de León Aguayo,La Paz,SIS,2025-1
+E00332,Eloisa,Cervántez Muro,La Paz,IND,2026-2
+E00333,Julio,Tamayo Lira,El Alto,ADM,2026-2
+E00334,Silvano,Niño Galarza,Cochabamba,ADM,2025-1
+E00335,Noemí,Armendáriz Paredes,Cochabamba,SIS,2026-2
+E00336,Iván,Ocasio Iglesias,Cochabamba,IND,2026-1
+E00337,Berta,Coronado Quintanilla,La Paz,IND,2025-2
+E00338,Guadalupe,Arias Limón,El Alto,ADM,2025-1
+E00339,Rolando,Ortega Gaona,La Paz,IND,2026-2
+E00340,Adela,Sosa Gutiérrez,Santa Cruz,SIS,2025-1
+E00341,Gabriela,Miramontes Guevara,Cochabamba,IND,2025-1
+E00342,Nelly,Solorio Gutiérrez,Santa Cruz,IND,2026-1
+E00343,Paulina,Alejandro Haro,Cochabamba,IND,2025-2
+E00344,Carlos,León Reyes,Sucre,SIS,2025-1
+E00345,Pascual,Treviño Camacho,Santa Cruz,ADM,2026-2
+E00346,Aldonza,Collado Arreola,Santa Cruz,IND,2025-1
+E00347,Cristal,Meza Cuellar,Cochabamba,SIS,2025-1
+E00348,Pablo,Baca Rincón,Santa Cruz,ADM,2025-1
+E00349,Marcela,Longoria Arellano,Cochabamba,ADM,2025-2
+E00350,Violeta,Anguiano Apodaca,La Paz,SIS,2025-1
+E00351,Bernardo,Villarreal Almanza,La Paz,SIS,2026-1
+E00352,Micaela,Espinal Moya,La Paz,ADM,2026-1
+E00353,Germán,Valentín Prado,Santa Cruz,IND,2026-2
+E00354,Sofía,Parra Perea,Santa Cruz,ADM,2026-1
+E00355,María del Carmen,Jasso Zamora,Santa Cruz,IND,2025-1
+E00356,Yolanda,Muñiz Lucio,La Paz,ADM,2025-1
+E00357,Linda,Portillo Rojo,Santa Cruz,ADM,2025-1
+E00358,Isabela,Naranjo Maya,El Alto,ADM,2025-1
+E00359,Cornelio,Reynoso Bañuelos,Cochabamba,ADM,2025-1
+E00360,Porfirio,Quiroz Peralta,La Paz,ADM,2025-2
+E00361,Ivonne,Estévez Soria,Cochabamba,SIS,2025-1
+E00362,Itzel,Hernádez Candelaria,Sucre,IND,2026-2
+E00363,Rebeca,Sanches Elizondo,Santa Cruz,ADM,2025-2
+E00364,Estela,Magaña Nevárez,La Paz,SIS,2025-2
+E00365,Leonel,Acosta Lucio,La Paz,SIS,2025-1
+E00366,Noelia,Palacios Negrete,Cochabamba,IND,2026-1
+E00367,Guadalupe,Regalado Alcántar,Santa Cruz,ADM,2025-1
+E00368,Rebeca,Avilés Pabón,Santa Cruz,IND,2025-1
+E00369,Aldo,Bravo Muñiz,El Alto,ADM,2025-1
+E00370,Gloria,Villa Gutiérrez,El Alto,IND,2025-1
+E00371,Anabel,Raya Carrera,La Paz,ADM,2025-1
+E00372,Lourdes,Sandoval Juárez,Cochabamba,ADM,2025-1
+E00373,Minerva,Serrano Alcántar,Santa Cruz,ADM,2026-1
+E00374,Esther,Quintanilla Urbina,La Paz,SIS,2025-1
+E00375,Paola,Méndez Adame,Santa Cruz,ADM,2026-1
+E00376,Ramón,Luevano Ramos,Cochabamba,SIS,2026-1
+E00377,Adán,Serna Dávila,Cochabamba,IND,2025-1
+E00378,Anel,Alcala Preciado,La Paz,ADM,2026-2
+E00379,Mariano,Ruiz Saucedo,La Paz,SIS,2025-2
+E00380,Mauricio,Ozuna Ponce,La Paz,SIS,2026-2
+E00381,Jorge,Tijerina Montemayor,Santa Cruz,SIS,2025-1
+E00382,Flavio,Blanco Corona,El Alto,ADM,2025-2
+E00383,Pedro,Marín Amador,El Alto,IND,2025-2
+E00384,Yolanda,Granados Montoya,La Paz,IND,2026-1
+E00385,Rosario,Meraz Velasco,Cochabamba,ADM,2025-1
+E00386,Guadalupe,Cisneros Mireles,Cochabamba,SIS,2025-1
+E00387,Mauro,Paredes Villalpando,El Alto,ADM,2026-2
+E00388,Ana María,Rendón Ulloa,Santa Cruz,SIS,2025-1
+E00389,Antonia,Orta Solorzano,El Alto,ADM,2026-1
+E00390,Esmeralda,Ledesma Núñez,El Alto,SIS,2025-1
+E00391,Renato,de la Crúz Lerma,Sucre,ADM,2025-1
+E00392,Francisco,Zedillo Almonte,El Alto,SIS,2026-1
+E00393,Luisa,Arias Tórrez,Sucre,IND,2025-1
+E00394,Porfirio,Badillo Correa,El Alto,ADM,2025-1
+E00395,Samuel,Quesada Lebrón,La Paz,IND,2025-2
+E00396,Jorge,Verduzco Escamilla,La Paz,ADM,2025-1
+E00397,Asunción,Olivas Villareal,La Paz,SIS,2025-1
+E00398,Guillermina,Lara Avilés,La Paz,IND,2025-1
+E00399,Celia,Becerra Montenegro,La Paz,ADM,2025-2
+E00400,Leonardo,Sarabia Lucero,Cochabamba,SIS,2025-1
+E00401,Irma,Carreón Partida,Sucre,SIS,2025-2
+E00402,Paulina,Nieto Leyva,La Paz,SIS,2025-2
+E00403,Luz,Madrigal Miramontes,Sucre,IND,2025-1
+E00404,Virginia,Bravo Benavides,El Alto,SIS,2025-1
+E00405,Araceli,Gurule Heredia,El Alto,SIS,2025-2
+E00406,Marisela,Rolón Amaya,Santa Cruz,IND,2025-1
+E00407,Rocío,Anaya Girón,Santa Cruz,IND,2025-1
+E00408,Isabel,Ureña Alejandro,El Alto,ADM,2025-2
+E00409,Humberto,Cintrón Reyna,El Alto,SIS,2025-1
+E00410,José Manuél,Duarte Cavazos,El Alto,ADM,2025-2
+E00411,Cristal,Perea Valenzuela,Cochabamba,ADM,2025-2
+E00412,Yuridia,Otero Figueroa,Santa Cruz,IND,2025-1
+E00413,Camilo,Balderas Velasco,La Paz,SIS,2025-2
+E00414,Elisa,Rascón Amaya,La Paz,ADM,2025-1
+E00415,Elvia,Arce Duarte,La Paz,ADM,2026-2
+E00416,Concepción,Ulloa Jimínez,La Paz,SIS,2025-1
+E00417,Yuridia,Casárez Villaseñor,Cochabamba,ADM,2025-1
+E00418,Alicia,Benavides Bahena,Cochabamba,SIS,2025-2
+E00419,Guillermo,Cardenas Prieto,Santa Cruz,IND,2025-2
+E00420,Araceli,Peralta Durán,Sucre,SIS,2026-2
+E00421,Isaac,Vargas Villalobos,La Paz,SIS,2026-2
+E00422,René,Galván Lemus,La Paz,ADM,2025-2
+E00423,Genaro,Romo Saldaña,La Paz,IND,2026-2
+E00424,Genaro,de la Crúz Acevedo,El Alto,SIS,2025-2
+E00425,Concepción,Moya Llamas,El Alto,SIS,2025-2
+E00426,Cristal,Cano Villanueva,La Paz,IND,2025-1
+E00427,Bruno,Rosales Dávila,La Paz,ADM,2025-1
+E00428,Cristina,Vásquez Bétancourt,El Alto,ADM,2026-1
+E00429,Patricio,Ramos Amador,La Paz,IND,2026-1
+E00430,Adela,Peña Borrego,Santa Cruz,IND,2025-1
+E00431,Asunción,Saldivar Brito,Cochabamba,SIS,2025-2
+E00432,Horacio,Collado Alarcón,El Alto,ADM,2026-2
+E00433,Jos,Marín Candelaria,El Alto,ADM,2025-1
+E00434,Arcelia,Sevilla Lucio,El Alto,IND,2025-1
+E00435,Alicia,Garrido Altamirano,Sucre,ADM,2026-1
+E00436,Joaquín,Carvajal López,Santa Cruz,IND,2025-1
+E00437,Jos,Soliz Cedillo,Cochabamba,IND,2025-2
+E00438,Estela,Iglesias Duarte,Cochabamba,SIS,2025-1
+E00439,Oswaldo,Jiménez Villa,La Paz,SIS,2025-2
+E00440,Teodoro,Gallegos Valdés,Cochabamba,SIS,2026-2
+E00441,Nayeli,Bernal Tejeda,Cochabamba,ADM,2025-1
+E00442,Elvia,Alvarez Enríquez,La Paz,SIS,2025-2
+E00443,Esteban,Escobar Granados,La Paz,ADM,2025-1
+E00444,Minerva,Meléndez Preciado,Santa Cruz,SIS,2025-1
+E00445,Leonor,Montalvo Montoya,Santa Cruz,ADM,2025-2
+E00446,Eugenio,Rivera Rivero,Santa Cruz,ADM,2025-1
+E00447,Rodrigo,Rubio Santiago,La Paz,IND,2025-1
+E00448,Lucas,Carrión Lomeli,La Paz,IND,2025-2
+E00449,Ramiro,Aguayo Gastélum,El Alto,ADM,2026-2
+E00450,Celia,Nevárez Aranda,El Alto,SIS,2026-1
+E00451,Cristian,Olivera Cruz,La Paz,IND,2025-1
+E00452,Aldo,Aponte Mojica,Santa Cruz,IND,2026-1
+E00453,Linda,Muro Batista,El Alto,IND,2025-1
+E00454,Enrique,Jaramillo Zavala,La Paz,SIS,2026-2
+E00455,Ricardo,Bonilla Magaña,Cochabamba,ADM,2025-1
+E00456,Alfredo,Casárez Quintero,El Alto,SIS,2025-2
+E00457,Carolina,Duarte Zaragoza,La Paz,IND,2025-2
+E00458,Micaela,Amaya Cervantes,La Paz,SIS,2026-2
+E00459,Norma,Navarrete Cardenas,El Alto,ADM,2026-1
+E00460,Mauro,Figueroa Loera,La Paz,IND,2025-2
+E00461,Hilda,Crespo Peres,La Paz,IND,2025-1
+E00462,Ernesto,Pantoja Sauceda,Santa Cruz,SIS,2025-1
+E00463,Darío,Mireles Canales,La Paz,ADM,2026-1
+E00464,Carla,Godoy Solorzano,El Alto,ADM,2025-1
+E00465,Irma,Briones Cantú,Cochabamba,ADM,2025-1
+E00466,Pamela,Morales Curiel,Sucre,ADM,2025-2
+E00467,Inés,Estévez Acuña,La Paz,ADM,2025-1
+E00468,Violeta,Alarcón Mesa,Santa Cruz,IND,2025-1
+E00469,Aida,Santacruz Abrego,Cochabamba,ADM,2026-1
+E00470,Indira,Jiménez García,La Paz,SIS,2026-1
+E00471,Mónica,Loera Briones,Cochabamba,IND,2025-1
+E00472,Ricardo,Montero Cepeda,Cochabamba,SIS,2026-1
+E00473,Pedro,Cintrón Verduzco,El Alto,ADM,2025-1
+E00474,Germán,Preciado Téllez,El Alto,ADM,2025-1
+E00475,Clemente,Pacheco Lira,La Paz,IND,2026-2
+E00476,Elsa,Gracia Castañeda,El Alto,ADM,2026-2
+E00477,Georgina,Grijalva Mares,Santa Cruz,ADM,2025-2
+E00478,Fabiola,de la Torre Piña,El Alto,ADM,2025-1
+E00479,Nadia,Moreno Montez,El Alto,IND,2025-1
+E00480,Adalberto,Guerra Arenas,El Alto,SIS,2026-1
+E00481,Federico,Urías Manzanares,El Alto,SIS,2026-2
+E00482,Ruby,de la Rosa Guerrero,La Paz,ADM,2025-2
+E00483,Georgina,Tejeda Gamboa,Santa Cruz,IND,2025-2
+E00484,Vanesa,Cavazos Garibay,Cochabamba,SIS,2026-2
+E00485,Débora,Barrientos Ríos,Sucre,IND,2025-1
+E00486,José Manuél,Gonzales Molina,Santa Cruz,ADM,2025-1
+E00487,José Eduardo,Ocasio Solano,La Paz,IND,2025-1
+E00488,Alejandra,Menéndez Valdez,El Alto,IND,2026-1
+E00489,Carmen,Serna Badillo,La Paz,SIS,2025-1
+E00490,Sessa,Palacios Ochoa,El Alto,IND,2025-1
+E00491,Itzel,Lira Tamayo,Sucre,IND,2025-2
+E00492,Adalberto,Pabón Olivera,El Alto,SIS,2025-2
+E00493,Jerónimo,Lara Mondragón,Santa Cruz,IND,2025-1
+E00494,Graciela,Rodríquez Loera,Cochabamba,SIS,2026-1
+E00495,Barbara,Fajardo Juárez,La Paz,IND,2025-2
+E00496,José,Guerrero Marrero,La Paz,IND,2026-1
+E00497,Alfredo,Sanabria Vera,Santa Cruz,ADM,2025-2
+E00498,Alberto,Armas Batista,La Paz,SIS,2026-1
+E00499,Estefanía,Menchaca Elizondo,Cochabamba,IND,2025-1
+E00500,Hugo,Mondragón Cotto,Santa Cruz,ADM,2025-1
+E00501,Olivia,Patiño Rincón,Santa Cruz,IND,2026-2
+E00502,Abraham,Gómez Acevedo,Cochabamba,ADM,2025-1
+E00503,Victoria,Navarro Tijerina,El Alto,IND,2026-2
+E00504,Sofía,Medrano Hernandes,La Paz,ADM,2026-2
+E00505,Estela,Suárez Almanza,Santa Cruz,ADM,2025-1
+E00506,Renato,Rubio Adame,La Paz,ADM,2025-2
+E00507,Esmeralda,Santana Palomino,Sucre,IND,2026-2
+E00508,Germán,Negrón Farías,La Paz,SIS,2025-2
+E00509,Antonio,Armas Valdez,Santa Cruz,IND,2025-1
+E00510,Carmen,Rivas Grijalva,Santa Cruz,ADM,2026-2
+E00511,María Teresa,Ballesteros Preciado,Cochabamba,SIS,2025-1
+E00512,Alma,Arevalo Henríquez,La Paz,SIS,2025-2
+E00513,Darío,Centeno Figueroa,El Alto,ADM,2026-1
+E00514,Silvia,Ruelas Hernandes,La Paz,IND,2025-1
+E00515,Nelly,Enríquez Amador,El Alto,ADM,2026-1
+E00516,Luisa,Barraza Gonzales,Cochabamba,SIS,2025-2
+E00517,Bruno,Sisneros Fierro,Santa Cruz,ADM,2025-1
+E00518,Enrique,Benavídez Barreto,La Paz,IND,2025-1
+E00519,Susana,Espinoza Aguayo,Cochabamba,IND,2025-1
+E00520,María del Carmen,Roybal Vaca,El Alto,ADM,2025-2
+E00521,Silvano,Parra Santillán,El Alto,IND,2025-2
+E00522,Isaac,Salinas Chávez,Cochabamba,ADM,2026-2
+E00523,Natividad,Olvera Lugo,El Alto,SIS,2025-1
+E00524,Sandra,Sarabia Crespo,Santa Cruz,SIS,2026-2
+E00525,Alonso,Mercado Villalobos,Sucre,ADM,2025-1
+E00526,Mariana,Nájera Rascón,Santa Cruz,SIS,2026-1
+E00527,María Luisa,González Loya,Santa Cruz,SIS,2025-1
+E00528,Minerva,Rico Treviño,El Alto,ADM,2025-1
+E00529,Esteban,Velázquez Treviño,El Alto,IND,2025-1
+E00530,Lourdes,Santillán Archuleta,Santa Cruz,SIS,2025-1
+E00531,Estela,Velásquez Noriega,La Paz,SIS,2025-1
+E00532,Abraham,Alva Lovato,Santa Cruz,ADM,2025-2
+E00533,Modesto,Mendoza Verduzco,La Paz,ADM,2026-1
+E00534,Elena,Padilla Quiroz,El Alto,SIS,2025-1
+E00535,Andrés,Lemus Rico,El Alto,SIS,2026-1
+E00536,Raúl,Saiz Alonzo,La Paz,ADM,2025-1
+E00537,Enrique,Raya Treviño,Santa Cruz,ADM,2025-1
+E00538,Bruno,Mora Gil,Sucre,ADM,2025-1
+E00539,Camila,Urías Serrano,La Paz,SIS,2025-1
+E00540,Frida,Ramos Ojeda,Santa Cruz,IND,2026-1
+E00541,Wendolin,Barrientos Madrigal,Cochabamba,SIS,2025-1
+E00542,Armando,Rentería Navarro,Santa Cruz,ADM,2025-2
+E00543,Gregorio,Vanegas Lebrón,El Alto,IND,2025-1
+E00544,Cristina,Zapata Salcido,La Paz,ADM,2025-1
+E00545,Aida,Piña Jaime,Cochabamba,IND,2026-1
+E00546,Daniela,Linares Madrigal,El Alto,ADM,2025-2
+E00547,Jacobo,Adame Cazares,Santa Cruz,SIS,2025-2
+E00548,Rebeca,Aguayo Matías,La Paz,ADM,2025-2
+E00549,Linda,Armas de la Torre,El Alto,IND,2025-1
+E00550,Teresa,Granado Morales,El Alto,SIS,2025-2
+E00551,Aida,Sáenz Alvarado,La Paz,ADM,2025-1
+E00552,Abraham,Mora Mares,El Alto,ADM,2025-1
+E00553,Abril,Juárez Escamilla,Cochabamba,ADM,2025-2
+E00554,Guillermina,Grijalva Serna,Santa Cruz,ADM,2025-2
+E00555,Mariano,Aponte Rivera,Santa Cruz,SIS,2025-2
+E00556,Verónica,Castillo Matos,Cochabamba,ADM,2025-1
+E00557,Verónica,Cardenas Espino,Cochabamba,IND,2026-1
+E00558,Mayte,Curiel Durán,Sucre,ADM,2025-1
+E00559,Nicolás,Mercado Rivera,La Paz,SIS,2025-1
+E00560,Eva,Tello Arce,La Paz,SIS,2025-1
+E00561,Elena,Gil Zayas,La Paz,SIS,2026-1
+E00562,José Emilio,Sierra Escalante,La Paz,IND,2025-1
+E00563,Rosalia,Cervantes Quiñónez,El Alto,ADM,2025-2
+E00564,Amalia,Solorzano Arias,La Paz,ADM,2026-2
+E00565,Pedro,Sepúlveda Bernal,La Paz,ADM,2026-1
+E00566,Óscar,Echeverría Cepeda,El Alto,SIS,2025-2
+E00567,Gerónimo,Cortez Benítez,El Alto,ADM,2025-1
+E00568,Nayeli,Olivares Carrión,El Alto,IND,2025-2
+E00569,Luis,Velásquez Orellana,La Paz,ADM,2025-2
+E00570,Rubén,Rojo Figueroa,Santa Cruz,ADM,2025-1
+E00571,Alfonso,Cabán Montaño,El Alto,ADM,2025-1
+E00572,Marcos,Palomo Lozano,La Paz,IND,2025-1
+E00573,Luz,Cardenas Calvillo,El Alto,IND,2025-1
+E00574,Isabela,Garica Maya,La Paz,IND,2026-2
+E00575,Fabiola,Mena Briseño,Cochabamba,IND,2025-2
+E00576,Margarita,Tórrez Garza,Santa Cruz,ADM,2025-2
+E00577,Abelardo,Rascón Loya,La Paz,ADM,2026-2
+E00578,Rodolfo,Echeverría Anguiano,El Alto,ADM,2025-2
+E00579,Gabino,Pabón Urbina,La Paz,ADM,2025-1
+E00580,Laura,Anguiano Pantoja,El Alto,ADM,2026-1
+E00581,Miguel Ángel,Briones Apodaca,La Paz,IND,2025-1
+E00582,Hernán,Espino de la Torre,Cochabamba,IND,2025-1
+E00583,Clara,Ordóñez Quintana,La Paz,IND,2025-2
+E00584,Homero,Puga Cotto,El Alto,IND,2025-2
+E00585,Jaqueline,Muñiz Fajardo,El Alto,ADM,2025-2
+E00586,Marisol,Navarrete Téllez,El Alto,SIS,2026-1
+E00587,Virginia,Benítez Guajardo,El Alto,ADM,2026-1
+E00588,Karla,Lerma Saiz,Cochabamba,ADM,2025-1
+E00589,Juan,Alarcón Rincón,Cochabamba,ADM,2025-1
+E00590,Cristobal,Leal Angulo,Cochabamba,SIS,2025-1
+E00591,César,Melgar Oquendo,El Alto,ADM,2026-1
+E00592,Lucía,Mireles Estrada,Santa Cruz,ADM,2026-1
+E00593,Alma,Villaseñor Puga,La Paz,SIS,2026-1
+E00594,Natividad,Figueroa Quiñónez,La Paz,ADM,2025-1
+E00595,Gabriel,Coronado Villagómez,Sucre,IND,2025-2
+E00596,Luz,Santana Casárez,Cochabamba,SIS,2025-1
+E00597,Josefina,Mares Villanueva,El Alto,SIS,2026-1
+E00598,Rosa,Arteaga Batista,El Alto,IND,2026-1
+E00599,Renato,Melgar Lara,La Paz,ADM,2026-1
+E00600,Miguel,Posada Carmona,La Paz,SIS,2026-2
+E00601,Juan Carlos,Vargas Villalpando,Santa Cruz,ADM,2025-1
+E00602,Mayte,Aguilar Heredia,Cochabamba,ADM,2025-1
+E00603,Perla,Vélez Acuña,Cochabamba,IND,2025-1
+E00604,Daniel,Salinas Bonilla,El Alto,ADM,2026-1
+E00605,Florencia,Reyna Covarrubias,La Paz,SIS,2026-2
+E00606,Eric,Vera Parra,El Alto,ADM,2025-1
+E00607,César,Rentería Carvajal,Cochabamba,IND,2025-1
+E00608,Yuridia,Miranda Henríquez,La Paz,SIS,2025-1
+E00609,Genaro,Serrato Juárez,Sucre,ADM,2026-2
+E00610,José,Casas Gollum,La Paz,ADM,2025-2
+E00611,Socorro,del Valle Garibay,Santa Cruz,SIS,2025-1
+E00612,Uriel,Moya Bétancourt,Sucre,SIS,2025-1
+E00613,Marcos,Madera Guerra,La Paz,ADM,2025-1
+E00614,Conchita,Alemán Leal,La Paz,ADM,2025-2
+E00615,José Emilio,Haro Adame,El Alto,ADM,2026-1
+E00616,María Elena,Puente Ceja,El Alto,SIS,2026-1
+E00617,Emiliano,Lugo de León,Santa Cruz,ADM,2026-2
+E00618,Tomás,Jaime Echeverría,Cochabamba,SIS,2025-1
+E00619,Helena,Sisneros Tirado,La Paz,IND,2025-1
+E00620,Jerónimo,Granados Mireles,Cochabamba,ADM,2025-2
+E00621,Delia,Archuleta Bernal,La Paz,SIS,2025-1
+E00622,Luisa,Montaño Berríos,Cochabamba,SIS,2025-1
+E00623,Olga,Bravo Barreto,La Paz,SIS,2026-1
+E00624,Uriel,Gonzales Medina,La Paz,IND,2025-1
+E00625,Florencia,Delgadillo Ortega,El Alto,SIS,2026-2
+E00626,Lilia,Jasso Téllez,El Alto,IND,2025-2
+E00627,Horacio,Acosta Téllez,Cochabamba,ADM,2025-1
+E00628,Carmen,Olvera Chacón,La Paz,SIS,2026-2
+E00629,Helena,Padilla Domínguez,Cochabamba,ADM,2025-1
+E00630,Gregorio,Villaseñor Navarrete,El Alto,ADM,2026-1
+E00631,Claudio,García Garibay,El Alto,IND,2025-1
+E00632,Cristobal,Mojica Lucero,Cochabamba,IND,2025-1
+E00633,Luz,Solano Garza,Cochabamba,ADM,2025-1
+E00634,Zacarías,Saldivar Villarreal,El Alto,ADM,2025-2
+E00635,Esperanza,Alcántar Arias,El Alto,SIS,2025-1
+E00636,Alejandro,Bermúdez Colón,El Alto,ADM,2025-2
+E00637,Octavio,Menéndez Mateo,Cochabamba,ADM,2026-1
+E00638,Alberto,Vaca Haro,La Paz,IND,2025-1
+E00639,Teodoro,Padilla Hinojosa,La Paz,IND,2025-2
+E00640,José Manuél,Matos Menchaca,La Paz,SIS,2025-1
+E00641,Hernán,Alfaro Dueñas,La Paz,ADM,2025-1
+E00642,Serafín,Rangel Delgado,La Paz,ADM,2026-2
+E00643,Araceli,Velásquez Gallegos,Cochabamba,ADM,2026-1
+E00644,Manuel,Guerra Monroy,La Paz,ADM,2025-1
+E00645,Wilfrido,Moya Zapata,La Paz,SIS,2025-1
+E00646,Aurora,Ojeda Cervántez,La Paz,ADM,2025-1
+E00647,Norma,Frías Carrión,El Alto,ADM,2025-2
+E00648,Flavio,Acosta Hidalgo,La Paz,IND,2025-2
+E00649,Sandra,Nieves Barrios,El Alto,IND,2026-2
+E00650,Humberto,Figueroa Valdivia,El Alto,ADM,2025-2
+E00651,Laura,Carreón Candelaria,El Alto,IND,2025-2
+E00652,Caridad,Rico Barreto,Cochabamba,ADM,2025-1
+E00653,Karina,Samaniego Barajas,El Alto,SIS,2025-1
+E00654,Rosario,Mojica Gaytán,Santa Cruz,SIS,2025-1
+E00655,Leonor,Gurule Alemán,Santa Cruz,IND,2025-2
+E00656,Mariana,Godoy Mendoza,La Paz,IND,2025-2
+E00657,Germán,Esquivel Tamez,La Paz,IND,2025-1
+E00658,Helena,Flores Ruiz,El Alto,ADM,2025-1
+E00659,Nancy,Ávila Nevárez,La Paz,SIS,2026-2
+E00660,María del Carmen,Godoy Cantú,El Alto,IND,2025-1
+E00661,Lorenzo,Barajas Casanova,Santa Cruz,ADM,2025-1
+E00662,Manuel,Olivárez Loya,El Alto,IND,2025-2
+E00663,Alonso,Cabrera Pulido,La Paz,IND,2025-1
+E00664,Elvira,Alarcón Gaona,El Alto,SIS,2026-2
+E00665,Graciela,Rosas Cisneros,Cochabamba,IND,2025-2
+E00666,Nancy,Muñoz Negrón,Cochabamba,IND,2026-1
+E00667,Dolores,Sauceda Calderón,La Paz,SIS,2025-2
+E00668,Manuel,Cazares Ayala,Santa Cruz,IND,2025-2
+E00669,Renato,Solorio Leyva,El Alto,ADM,2025-2
+E00670,Fidel,Sauceda Botello,El Alto,IND,2025-1
+E00671,Raquel,Vélez Montañez,Santa Cruz,SIS,2025-1
+E00672,Noemí,Saiz Jasso,Sucre,SIS,2026-1
+E00673,Amalia,Hinojosa Báez,La Paz,ADM,2026-1
+E00674,Serafín,Vanegas Hurtado,Cochabamba,ADM,2025-2
+E00675,Gabriela,del Valle Guillen,La Paz,IND,2026-1
+E00676,Santiago,Villalobos Vargas,El Alto,IND,2026-1
+E00677,José Carlos,Galván Mota,El Alto,IND,2025-1
+E00678,Zoé,Espinosa Flores,El Alto,SIS,2025-2
+E00679,Jerónimo,Heredia Hinojosa,Cochabamba,SIS,2026-1
+E00680,Celia,Murillo Escamilla,Santa Cruz,IND,2025-1
+E00681,Benito,Calderón Carrillo,Cochabamba,SIS,2026-2
+E00682,Ernesto,Gutiérrez Reyna,Cochabamba,SIS,2025-1
+E00683,Elias,Téllez Delgadillo,La Paz,SIS,2025-1
+E00684,Natividad,Acosta Ornelas,Cochabamba,ADM,2026-2
+E00685,Sofía,Irizarry Mena,La Paz,SIS,2025-1
+E00686,Martha,Alcántar Sanches,La Paz,ADM,2025-1
+E00687,Hilda,Olivares Osorio,El Alto,ADM,2026-1
+E00688,Dalia,Uribe Salinas,Cochabamba,IND,2025-1
+E00689,Augusto,Dueñas Tirado,El Alto,SIS,2025-1
+E00690,Reynaldo,Flórez Orosco,El Alto,SIS,2025-1
+E00691,Rolando,Ureña Enríquez,Sucre,IND,2026-2
+E00692,Francisco,Carrillo Salcedo,La Paz,IND,2025-1
+E00693,Mateo,Sánchez Negrete,El Alto,SIS,2025-1
+E00694,Modesto,Peralta Zúñiga,La Paz,IND,2025-2
+E00695,Barbara,Jaimes Gamboa,Cochabamba,ADM,2025-1
+E00696,Luis Manuel,Solano Saldivar,La Paz,SIS,2025-1
+E00697,Helena,Aguilera del Río,El Alto,IND,2026-2
+E00698,Daniela,Pulido Valle,Cochabamba,ADM,2026-2
+E00699,David,Alemán Irizarry,El Alto,SIS,2025-1
+E00700,Alberto,Otero Maldonado,Santa Cruz,ADM,2025-1
+E00701,Irma,Ponce Portillo,Cochabamba,SIS,2025-2
+E00702,Claudia,Arroyo Rivera,El Alto,ADM,2025-2
+E00703,Tania,Hinojosa Leiva,El Alto,IND,2025-2
+E00704,Daniel,Ordóñez Porras,La Paz,ADM,2025-1
+E00705,Violeta,Gutiérrez Bernal,Santa Cruz,ADM,2026-2
+E00706,Horacio,Carvajal Nieto,La Paz,ADM,2025-2
+E00707,Julia,Cardenas Verdugo,Cochabamba,ADM,2025-2
+E00708,Soledad,Segura Gaitán,La Paz,ADM,2026-1
+E00709,Mayte,Gurule Cordero,El Alto,ADM,2025-1
+E00710,Yolanda,Medina Briones,Santa Cruz,ADM,2026-1
+E00711,Mariana,Haro Cotto,La Paz,IND,2025-1
+E00712,Rosalia,Urbina Baeza,Santa Cruz,ADM,2026-2
+E00713,Emilia,Aparicio Roybal,El Alto,ADM,2026-1
+E00714,Espartaco,Gutiérrez Ocasio,El Alto,IND,2025-1
+E00715,Alvaro,Osorio Fernández,La Paz,IND,2025-2
+E00716,Pilar,Gracia Duarte,Sucre,ADM,2025-2
+E00717,Mónica,Posada Santacruz,La Paz,SIS,2026-2
+E00718,Fabiola,Valverde Perea,La Paz,IND,2025-2
+E00719,Yeni,Jaime Riojas,Cochabamba,ADM,2025-1
+E00720,Caridad,Rodrígez Badillo,La Paz,ADM,2026-1

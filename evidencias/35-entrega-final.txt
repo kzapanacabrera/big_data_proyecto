@@ -1,0 +1,29 @@
+vm1
+Tue Dec  1 01:36:10 UTC 2026
+bigdata-academico-nodemanager-1 Up 4 hours
+bigdata-academico-resourcemanager-1 Up 4 hours
+bigdata-academico-hive-metastore-1 Up 4 hours
+bigdata-academico-superset-1 Up 4 hours (healthy)
+bigdata-academico-kafka-1 Up 4 hours
+bigdata-academico-trino-1 Up 4 hours (healthy)
+bigdata-academico-datanode-1 Up 4 hours
+bigdata-academico-namenode-1 Up 4 hours
+bigdata-academico-postgres-1 Up 4 hours (healthy)
+bigdata-academico-minio-1 Up 4 hours
+bigdata-academico-streaming Up 12 minutes
+{"nodeId":"academico-vm1","state":"ACTIVE","nodeVersion":{"version":"484"},"environment":"academico","coordinator":true,"coordinatorId":"3j5w7","starting":false,"uptime":"4.09h"}
+vm2
+Tue Dec  1 01:36:11 AM UTC 2026
+bigdata-academico-nodemanager-1 Up 2 hours
+bigdata-academico-datanode-1 Up 2 hours
+bigdata-academico-kafka-1 Up 2 hours
+bigdata-academico-trino-1 Up 2 hours (healthy)
+{"nodeId":"academico-vm2","state":"ACTIVE","nodeVersion":{"version":"484"},"environment":"academico","coordinator":false,"starting":false,"uptime":"2.07h"}
+vm3
+Tue Dec  1 01:36:14 AM UTC 2026
+
+bigdata-academico-kafka-1 Up 26 minutes
+bigdata-academico-trino-1 Up 26 minutes (healthy)
+bigdata-academico-datanode-1 Up 26 minutes
+bigdata-academico-nodemanager-1 Up 26 minutes
+{"nodeId":"academico-vm3","state":"ACTIVE","nodeVersion":{"version":"484"},"environment":"academico","coordinator":false,"starting":false,"uptime":"25.40m"}

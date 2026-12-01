@@ -1,0 +1,6 @@
+Tue Dec  1 03:59:45 PM UTC 2026
+LIVE-05dc02145e1f-000000001142	{"inscripcion_id": "E00539-2026-2-SIS016", "estudiante_id": "E00539", "materia_id": "SIS016", "periodo_id": "2026-2", "evento_id": "LIVE-05dc02145e1f-000000001142", "fecha_evento": "2026-12-01T15:59:58+00:00", "numero_sesion": 28, "estado_asistencia": "ausente", "evaluacion": null, "calificacion": null, "tipo": "asistencia"}
+LIVE-05dc02145e1f-000000001145	{"inscripcion_id": "E00328-2026-2-ADM010", "estudiante_id": "E00328", "materia_id": "ADM010", "periodo_id": "2026-2", "evento_id": "LIVE-05dc02145e1f-000000001145", "fecha_evento": "2026-12-01T15:59:59+00:00", "numero_sesion": 65, "estado_asistencia": "presente", "evaluacion": null, "calificacion": null, "tipo": "asistencia"}
+LIVE-05dc02145e1f-000000001147	{"inscripcion_id": "E00661-2026-2-ADM014", "estudiante_id": "E00661", "materia_id": "ADM014", "periodo_id": "2026-2", "evento_id": "LIVE-05dc02145e1f-000000001147", "fecha_evento": "2026-12-01T16:00:00+00:00", "numero_sesion": 46, "estado_asistencia": "presente", "evaluacion": null, "calificacion": null, "tipo": "asistencia"}
+
+Processed a total of 3 messages

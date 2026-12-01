@@ -1,0 +1,61 @@
+services:
+  hadoop:
+    image: apache/hadoop:3.4.2
+    user: "0:0"
+    network_mode: host
+    restart: unless-stopped
+    entrypoint: ["bash", "/opt/academico/iniciar.sh"]
+    extra_hosts:
+      ubuntuserver: ${VM1_IP:-10.77.36.11}
+      vm2: ${VM2_IP:-10.77.36.12}
+      vm3: ${VM3_IP:-10.77.36.13}
+    environment:
+      VM1_IP: ${VM1_IP:-10.77.36.11}
+      NODE_IP: ${NODE_IP:?Indica NODE_IP}
+      HADOOP_HEAPSIZE_MAX: ${HADOOP_HEAPSIZE_MAX:-256}
+      YARN_NODE_MEMORY_MB: ${YARN_NODE_MEMORY_MB:-768}
+      YARN_NODE_CORES: ${YARN_NODE_CORES:-1}
+      YARN_DISK_MAX_PERCENT: ${YARN_DISK_MAX_PERCENT:-90}
+      YARN_DISK_MIN_FREE_MB: ${YARN_DISK_MIN_FREE_MB:-0}
+    volumes:
+      - ./hadoop/iniciar.sh:/opt/academico/iniciar.sh:ro
+
+  kafka:
+    image: apache/kafka:4.1.1
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      CLUSTER_ID: d4AP7lc8QAGjewz-zadXgw
+      KAFKA_NODE_ID: ${NODE_ID:?Indica NODE_ID}
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: BROKER://${NODE_IP}:9092,CONTROLLER://${NODE_IP}:9093
+      KAFKA_ADVERTISED_LISTENERS: BROKER://${NODE_IP}:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: BROKER:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: BROKER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@${VM1_IP:-10.77.36.11}:9093,2@${VM2_IP:-10.77.36.12}:9093,3@${VM3_IP:-10.77.36.13}:9093
+      KAFKA_CONTROLLER_QUORUM_ELECTION_TIMEOUT_MS: "5000"
+      KAFKA_CONTROLLER_QUORUM_FETCH_TIMEOUT_MS: "15000"
+      KAFKA_BROKER_SESSION_TIMEOUT_MS: "45000"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xms128m -Xmx256m
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_DEFAULT_REPLICATION_FACTOR: 3
+      KAFKA_MIN_INSYNC_REPLICAS: 2
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 3
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 3
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 2
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+    volumes:
+      - kafka:/var/lib/kafka/data
+
+  trino:
+    image: trinodb/trino:484
+    restart: unless-stopped
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-}
+    ports:
+      - "${NODE_IP}:8080:8080"
+    volumes:
+      - ./trino/config:/etc/trino:ro

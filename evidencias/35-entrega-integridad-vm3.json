@@ -1,0 +1,15 @@
+{
+  "archivos": {
+    "infra/compose.vm3.yml": "24cc3a6d336142f351c1610e1f914dfcb2f52e51087b0baa668afa1c259c240b",
+    "infra/servicios-comunes.yml": "9e472e36e5b2f75b3603b31f824fc12d05a48b14d7a3f74d159c25f0995d49a6",
+    "infra/desplegar-nodo.sh": "02bb983601bc38bd987afe8086b7f24f592cd1d1a45ecbd92e059758e991a4a0",
+    "infra/red-cluster.sh": "0e3a2807a384dc4e5caa883062c3c327f9fdd0f2c44b4a2a474b17ce09435778",
+    "infra/nodos/vm3.env": "16a9d570a7d79ed616fc397f189dd653e572fd11c8e6c84eb6f2954352a4e1c1",
+    "infra/hadoop/iniciar.sh": "f8f38d3b939a161badb914f9c0212bd04ac1f54a5f2a2439825bd8032396a6d4",
+    "infra/trino/preparar.sh": "a161ad953cb7970ec31779c4aff96213ddf1674e10a087e6639df7799bd243fb"
+  },
+  "diferencias_locales": [
+    "infra/servicios-comunes.yml",
+    "infra/hadoop/iniciar.sh"
+  ]
+}

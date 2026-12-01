@@ -1,0 +1,337 @@
+{
+  "verificado_utc": "2026-12-01T01:24:43.216219+00:00",
+  "dashboards": [
+    {
+      "id": 4,
+      "titulo": "Retención académica",
+      "slug": "academico-retencion",
+      "publicado": true,
+      "graficos": [
+        {
+          "id": 20,
+          "titulo": "Retención académica · Continuaciones observadas",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Continuaciones observadas": 1126
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 21,
+          "titulo": "Retención académica · Tasa de retención",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Tasa de retención": 0.8634969325153374
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 22,
+          "titulo": "Retención al siguiente semestre",
+          "tipo": "echarts_timeseries_line",
+          "filas": 3,
+          "muestra": [
+            {
+              "periodo_id": "2025-1",
+              "Tasa de retención": 0.8658536585365854
+            },
+            {
+              "periodo_id": "2025-2",
+              "Tasa de retención": 0.868421052631579
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 23,
+          "titulo": "Retención por cohorte de ingreso",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 3,
+          "muestra": [
+            {
+              "cohorte": "2025-1",
+              "Tasa de retención": 0.8687572590011614
+            },
+            {
+              "cohorte": "2025-2",
+              "Tasa de retención": 0.8620689655172413
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 24,
+          "titulo": "Retención por sede",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 5,
+          "muestra": [
+            {
+              "sede": "La Paz",
+              "Tasa de retención": 0.8789954337899544
+            },
+            {
+              "sede": "Cochabamba",
+              "Tasa de retención": 0.8693877551020408
+            }
+          ],
+          "estado": "success"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Asistencia académica",
+      "slug": "academico-asistencia",
+      "publicado": true,
+      "graficos": [
+        {
+          "id": 15,
+          "titulo": "Asistencia académica · Ausencias",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Ausencias": 24776
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 16,
+          "titulo": "Asistencia académica · Tasa de ausentismo",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Tasa de ausentismo": 0.13980678945467678
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 17,
+          "titulo": "Evolución del ausentismo",
+          "tipo": "echarts_timeseries_line",
+          "filas": 4,
+          "muestra": [
+            {
+              "periodo_id": "2025-1",
+              "Tasa de ausentismo": 0.13814786585365854
+            },
+            {
+              "periodo_id": "2025-2",
+              "Tasa de ausentismo": 0.13875182748538012
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 18,
+          "titulo": "Ausentismo por sede",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 5,
+          "muestra": [
+            {
+              "sede": "La Paz",
+              "Tasa de ausentismo": 0.14912806176783813
+            },
+            {
+              "sede": "El Alto",
+              "Tasa de ausentismo": 0.13689583333333333
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 19,
+          "titulo": "Ausentismo por carrera",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 3,
+          "muestra": [
+            {
+              "carrera_id": "SIS",
+              "Tasa de ausentismo": 0.15070443645083934
+            },
+            {
+              "carrera_id": "IND",
+              "Tasa de ausentismo": 0.13765380313199105
+            }
+          ],
+          "estado": "success"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Rendimiento académico",
+      "slug": "academico-rendimiento",
+      "publicado": true,
+      "graficos": [
+        {
+          "id": 10,
+          "titulo": "Rendimiento académico · Nota media sobre 100",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Nota media sobre 100": 70.81992145178765
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 11,
+          "titulo": "Rendimiento académico · Tasa de aprobación",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Tasa de aprobación": 0.9310671722643553
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 12,
+          "titulo": "Evolución de la nota media",
+          "tipo": "echarts_timeseries_line",
+          "filas": 4,
+          "muestra": [
+            {
+              "periodo_id": "2025-1",
+              "Nota media sobre 100": 69.31806402439022
+            },
+            {
+              "periodo_id": "2025-2",
+              "Nota media sobre 100": 70.86014254385964
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 13,
+          "titulo": "Aprobación por carrera",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 3,
+          "muestra": [
+            {
+              "carrera_id": "ADM",
+              "Tasa de aprobación": 0.9344380403458213
+            },
+            {
+              "carrera_id": "IND",
+              "Tasa de aprobación": 0.9291107382550335
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 14,
+          "titulo": "Ocho materias con menor aprobación",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 8,
+          "muestra": [
+            {
+              "materia": "Estadística Aplicada",
+              "Tasa de aprobación": 0.9
+            },
+            {
+              "materia": "Administración I",
+              "Tasa de aprobación": 0.9033457249070632
+            }
+          ],
+          "estado": "success"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "titulo": "Matrícula académica",
+      "slug": "academico-matricula",
+      "publicado": true,
+      "graficos": [
+        {
+          "id": 5,
+          "titulo": "Matrícula académica · Inscripciones",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Inscripciones": 7384
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 6,
+          "titulo": "Matrícula académica · Sedes con matrícula",
+          "tipo": "big_number_total",
+          "filas": 1,
+          "muestra": [
+            {
+              "Sedes con matrícula": 5
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 7,
+          "titulo": "Evolución de las inscripciones",
+          "tipo": "echarts_timeseries_line",
+          "filas": 4,
+          "muestra": [
+            {
+              "periodo_id": "2025-1",
+              "Inscripciones": 1312
+            },
+            {
+              "periodo_id": "2025-2",
+              "Inscripciones": 1824
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 8,
+          "titulo": "Inscripciones por sede",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 5,
+          "muestra": [
+            {
+              "sede": "La Paz",
+              "Inscripciones": 2504
+            },
+            {
+              "sede": "El Alto",
+              "Inscripciones": 2000
+            }
+          ],
+          "estado": "success"
+        },
+        {
+          "id": 9,
+          "titulo": "Inscripciones por carrera",
+          "tipo": "echarts_timeseries_bar",
+          "filas": 3,
+          "muestra": [
+            {
+              "carrera_id": "ADM",
+              "Inscripciones": 2776
+            },
+            {
+              "carrera_id": "IND",
+              "Inscripciones": 2384
+            }
+          ],
+          "estado": "success"
+        }
+      ]
+    }
+  ]
+}

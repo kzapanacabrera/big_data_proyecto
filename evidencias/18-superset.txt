@@ -1,0 +1,5 @@
+Superset /health: OK
+Matrícula académica | 4 periodos | /superset/dashboard/academico-matricula/ | Estudiantes activos por periodo, con datos de matrícula por sede y carrera.
+Rendimiento académico | 4 periodos | /superset/dashboard/academico-rendimiento/ | Promedio de notas ponderado por la cantidad de estudiantes evaluados.
+Asistencia académica | 4 periodos | /superset/dashboard/academico-asistencia/ | Proporción de ausencias respecto a las sesiones registradas en cada periodo.
+Retención académica | 3 periodos | /superset/dashboard/academico-retencion/ | Proporción de estudiantes que se inscriben en el siguiente periodo observado.

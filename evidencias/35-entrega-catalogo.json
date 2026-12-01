@@ -1,0 +1,493 @@
+{
+  "verificado_utc": "2026-12-01T01:27:04.929471+00:00",
+  "tablas": [
+    {
+      "esquema": "bronze",
+      "tabla": "eventos_kafka",
+      "filas": 341547,
+      "ddl": "CREATE TABLE iceberg.bronze.eventos_kafka (\n   topic varchar,\n   partition_id integer,\n   offset_id bigint,\n   recibido_en timestamp(6) with time zone,\n   json varchar\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://bronze/academico/eventos_kafka'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00000-4-f2ea733c-351b-4456-89c0-c3092ec21617-0-00001.parquet",
+          "registros": 2,
+          "bytes": 2738
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00001-5-f2ea733c-351b-4456-89c0-c3092ec21617-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3250
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00002-6-f2ea733c-351b-4456-89c0-c3092ec21617-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3297
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00003-7-f2ea733c-351b-4456-89c0-c3092ec21617-0-00001.parquet",
+          "registros": 2,
+          "bytes": 2783
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00004-8-f2ea733c-351b-4456-89c0-c3092ec21617-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3249
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00005-9-f2ea733c-351b-4456-89c0-c3092ec21617-0-00001.parquet",
+          "registros": 3,
+          "bytes": 2848
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00000-7-8aa03ead-0fd7-42e7-a739-b64b26b03860-0-00001.parquet",
+          "registros": 9,
+          "bytes": 3112
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00001-8-8aa03ead-0fd7-42e7-a739-b64b26b03860-0-00001.parquet",
+          "registros": 4,
+          "bytes": 2955
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00002-9-8aa03ead-0fd7-42e7-a739-b64b26b03860-0-00001.parquet",
+          "registros": 12,
+          "bytes": 3265
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00003-10-8aa03ead-0fd7-42e7-a739-b64b26b03860-0-00001.parquet",
+          "registros": 5,
+          "bytes": 2989
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00004-11-8aa03ead-0fd7-42e7-a739-b64b26b03860-0-00001.parquet",
+          "registros": 6,
+          "bytes": 3020
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00005-12-8aa03ead-0fd7-42e7-a739-b64b26b03860-0-00001.parquet",
+          "registros": 4,
+          "bytes": 2930
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00000-6-06e47a84-798d-4456-94fb-f39d42589043-0-00001.parquet",
+          "registros": 2,
+          "bytes": 2786
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00001-7-06e47a84-798d-4456-94fb-f39d42589043-0-00001.parquet",
+          "registros": 2,
+          "bytes": 2750
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00002-8-06e47a84-798d-4456-94fb-f39d42589043-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3297
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00003-9-06e47a84-798d-4456-94fb-f39d42589043-0-00001.parquet",
+          "registros": 2,
+          "bytes": 2780
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00005-11-06e47a84-798d-4456-94fb-f39d42589043-0-00001.parquet",
+          "registros": 3,
+          "bytes": 2823
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00000-0-0b28be73-7ff1-484a-9509-c022d13913ef-0-00001.parquet",
+          "registros": 111339,
+          "bytes": 4047133
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00001-1-0b28be73-7ff1-484a-9509-c022d13913ef-0-00001.parquet",
+          "registros": 116790,
+          "bytes": 4251737
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://bronze/academico/eventos_kafka/data/00002-2-0b28be73-7ff1-484a-9509-c022d13913ef-0-00001.parquet",
+          "registros": 113358,
+          "bytes": 4128656
+        }
+      ]
+    },
+    {
+      "esquema": "gold",
+      "tabla": "asistencia_periodo",
+      "filas": 60,
+      "ddl": "CREATE TABLE iceberg.gold.asistencia_periodo (\n   periodo_id varchar,\n   sede varchar,\n   carrera_id varchar,\n   sesiones bigint,\n   ausencias bigint,\n   tasa_asistencia double\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://gold/academico/asistencia_periodo'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/asistencia_periodo/data/00000-66-8d495068-f523-45fa-b69c-25f661bc632f-0-00001.parquet",
+          "registros": 60,
+          "bytes": 2999
+        }
+      ]
+    },
+    {
+      "esquema": "gold",
+      "tabla": "indicadores_ventana",
+      "filas": 116,
+      "ddl": "CREATE TABLE iceberg.gold.indicadores_ventana (\n   inicio timestamp(6) with time zone,\n   fin timestamp(6) with time zone,\n   tipo varchar,\n   eventos bigint,\n   promedio_nota double,\n   ausencias bigint\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://gold/academico/indicadores_ventana'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/indicadores_ventana/data/00000-32-a3df105b-bc14-4d75-9441-70024b7349f8-0-00001.parquet",
+          "registros": 18,
+          "bytes": 2368
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/indicadores_ventana/data/00001-33-a3df105b-bc14-4d75-9441-70024b7349f8-0-00001.parquet",
+          "registros": 20,
+          "bytes": 2406
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/indicadores_ventana/data/00002-34-a3df105b-bc14-4d75-9441-70024b7349f8-0-00001.parquet",
+          "registros": 19,
+          "bytes": 2399
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/indicadores_ventana/data/00003-35-a3df105b-bc14-4d75-9441-70024b7349f8-0-00001.parquet",
+          "registros": 21,
+          "bytes": 2423
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/indicadores_ventana/data/00004-36-a3df105b-bc14-4d75-9441-70024b7349f8-0-00001.parquet",
+          "registros": 21,
+          "bytes": 2386
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/indicadores_ventana/data/00005-37-a3df105b-bc14-4d75-9441-70024b7349f8-0-00001.parquet",
+          "registros": 17,
+          "bytes": 2322
+        }
+      ]
+    },
+    {
+      "esquema": "gold",
+      "tabla": "matricula_periodo",
+      "filas": 60,
+      "ddl": "CREATE TABLE iceberg.gold.matricula_periodo (\n   periodo_id varchar,\n   sede varchar,\n   carrera_id varchar,\n   estudiantes bigint,\n   inscripciones bigint\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://gold/academico/matricula_periodo'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/matricula_periodo/data/00000-51-87abc081-d405-4a2c-a1f6-3380b2ed83e6-0-00001.parquet",
+          "registros": 60,
+          "bytes": 2222
+        }
+      ]
+    },
+    {
+      "esquema": "gold",
+      "tabla": "rendimiento_materia",
+      "filas": 120,
+      "ddl": "CREATE TABLE iceberg.gold.rendimiento_materia (\n   periodo_id varchar,\n   materia_id varchar,\n   materia varchar,\n   carrera_id varchar,\n   evaluados bigint,\n   promedio double,\n   tasa_aprobacion double\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://gold/academico/rendimiento_materia'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/rendimiento_materia/data/00000-58-caf4372a-1084-4f97-9116-6143bd65d56d-0-00001.parquet",
+          "registros": 120,
+          "bytes": 5317
+        }
+      ]
+    },
+    {
+      "esquema": "gold",
+      "tabla": "retencion_cohorte",
+      "filas": 89,
+      "ddl": "CREATE TABLE iceberg.gold.retencion_cohorte (\n   periodo_id varchar,\n   periodo_siguiente varchar,\n   cohorte varchar,\n   sede varchar,\n   carrera_id varchar,\n   estudiantes_base bigint,\n   retenidos bigint,\n   tasa_retencion double\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://gold/academico/retencion_cohorte'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/retencion_cohorte/data/00000-84-57af79d5-04f3-4b35-ade6-4169e1e374ec-0-00001.parquet",
+          "registros": 89,
+          "bytes": 3701
+        }
+      ]
+    },
+    {
+      "esquema": "gold",
+      "tabla": "riesgo_estudiantil",
+      "filas": 1846,
+      "ddl": "CREATE TABLE iceberg.gold.riesgo_estudiantil (\n   periodo_id varchar,\n   sede varchar,\n   carrera_id varchar,\n   estudiante_id varchar,\n   cohorte varchar,\n   promedio double,\n   tasa_asistencia double,\n   ausencias bigint,\n   sesiones bigint,\n   riesgo varchar\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://gold/academico/riesgo_estudiantil'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://gold/academico/riesgo_estudiantil/data/00000-91-baf73bc3-4fcc-4865-9396-305feb1f6ec6-0-00001.parquet",
+          "registros": 1846,
+          "bytes": 23708
+        }
+      ]
+    },
+    {
+      "esquema": "silver",
+      "tabla": "estudiantes",
+      "filas": 720,
+      "ddl": "CREATE TABLE iceberg.silver.estudiantes (\n   estudiante_id varchar,\n   nombre varchar,\n   apellidos varchar,\n   sede varchar,\n   carrera_id varchar,\n   cohorte varchar\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://silver/academico/estudiantes'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/estudiantes/data/00000-1-4f258d1e-324b-49ec-bdd1-7e73fd920eec-0-00001.parquet",
+          "registros": 720,
+          "bytes": 16809
+        }
+      ]
+    },
+    {
+      "esquema": "silver",
+      "tabla": "eventos",
+      "filas": 199368,
+      "ddl": "CREATE TABLE iceberg.silver.eventos (\n   inscripcion_id varchar,\n   estudiante_id varchar,\n   materia_id varchar,\n   periodo_id varchar,\n   evento_id varchar,\n   tipo varchar,\n   fecha_evento timestamp(6) with time zone,\n   numero_sesion integer,\n   estado_asistencia varchar,\n   evaluacion varchar,\n   calificacion integer\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://silver/academico/eventos'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos/data/00000-11-f7853dd4-b2fd-451a-9942-626515ed5fab-0-00001.parquet",
+          "registros": 66031,
+          "bytes": 664855
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos/data/00001-12-f7853dd4-b2fd-451a-9942-626515ed5fab-0-00001.parquet",
+          "registros": 66665,
+          "bytes": 668309
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos/data/00002-13-f7853dd4-b2fd-451a-9942-626515ed5fab-0-00001.parquet",
+          "registros": 66672,
+          "bytes": 665995
+        }
+      ]
+    },
+    {
+      "esquema": "silver",
+      "tabla": "eventos_stream",
+      "filas": 199408,
+      "ddl": "CREATE TABLE iceberg.silver.eventos_stream (\n   evento_id varchar,\n   tipo varchar,\n   fecha_evento timestamp(6) with time zone,\n   inscripcion_id varchar,\n   estudiante_id varchar,\n   materia_id varchar,\n   periodo_id varchar,\n   numero_sesion integer,\n   estado_asistencia varchar,\n   evaluacion varchar,\n   calificacion integer\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://silver/academico/eventos_stream'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00000-15-d026a3ca-d492-4b17-8b0c-1711f847bac0-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3502
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00001-16-d026a3ca-d492-4b17-8b0c-1711f847bac0-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3411
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00002-17-d026a3ca-d492-4b17-8b0c-1711f847bac0-0-00001.parquet",
+          "registros": 3,
+          "bytes": 3696
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00003-18-d026a3ca-d492-4b17-8b0c-1711f847bac0-0-00001.parquet",
+          "registros": 2,
+          "bytes": 3464
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00004-19-d026a3ca-d492-4b17-8b0c-1711f847bac0-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3502
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00000-20-3dc85775-ab48-4a05-b258-2c1ffd6f02cc-0-00001.parquet",
+          "registros": 5,
+          "bytes": 3934
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00001-21-3dc85775-ab48-4a05-b258-2c1ffd6f02cc-0-00001.parquet",
+          "registros": 4,
+          "bytes": 3889
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00002-22-3dc85775-ab48-4a05-b258-2c1ffd6f02cc-0-00001.parquet",
+          "registros": 3,
+          "bytes": 3751
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00003-23-3dc85775-ab48-4a05-b258-2c1ffd6f02cc-0-00001.parquet",
+          "registros": 4,
+          "bytes": 3865
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00004-24-3dc85775-ab48-4a05-b258-2c1ffd6f02cc-0-00001.parquet",
+          "registros": 4,
+          "bytes": 3673
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00005-25-3dc85775-ab48-4a05-b258-2c1ffd6f02cc-0-00001.parquet",
+          "registros": 4,
+          "bytes": 3706
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00000-6-1f6513b6-9f0f-4416-aebf-77968973b539-0-00001.parquet",
+          "registros": 33202,
+          "bytes": 399669
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00001-7-1f6513b6-9f0f-4416-aebf-77968973b539-0-00001.parquet",
+          "registros": 32829,
+          "bytes": 396567
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00002-8-1f6513b6-9f0f-4416-aebf-77968973b539-0-00001.parquet",
+          "registros": 33440,
+          "bytes": 401851
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00003-9-1f6513b6-9f0f-4416-aebf-77968973b539-0-00001.parquet",
+          "registros": 33225,
+          "bytes": 399447
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00004-10-1f6513b6-9f0f-4416-aebf-77968973b539-0-00001.parquet",
+          "registros": 33282,
+          "bytes": 400603
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00005-11-1f6513b6-9f0f-4416-aebf-77968973b539-0-00001.parquet",
+          "registros": 33390,
+          "bytes": 400216
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00000-18-9d0605e6-a8a3-4255-bc01-8503dd60839d-0-00001.parquet",
+          "registros": 3,
+          "bytes": 3689
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00003-19-9d0605e6-a8a3-4255-bc01-8503dd60839d-0-00001.parquet",
+          "registros": 2,
+          "bytes": 3510
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00004-20-9d0605e6-a8a3-4255-bc01-8503dd60839d-0-00001.parquet",
+          "registros": 2,
+          "bytes": 3620
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/eventos_stream/data/00005-21-9d0605e6-a8a3-4255-bc01-8503dd60839d-0-00001.parquet",
+          "registros": 1,
+          "bytes": 3500
+        }
+      ]
+    },
+    {
+      "esquema": "silver",
+      "tabla": "inscripciones",
+      "filas": 7384,
+      "ddl": "CREATE TABLE iceberg.silver.inscripciones (\n   inscripcion_id varchar,\n   periodo_id varchar,\n   materia_id varchar,\n   carrera_id varchar,\n   estudiante_id varchar,\n   fecha_inscripcion date,\n   sede varchar,\n   cohorte varchar,\n   materia varchar,\n   creditos integer,\n   inicio date,\n   fin date,\n   nota_final double,\n   aprobada integer,\n   sesiones bigint,\n   ausencias bigint,\n   tasa_asistencia double\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://silver/academico/inscripciones'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/inscripciones/data/00000-38-e2dec173-cd36-4295-bb8d-20ec59399d62-0-00001.parquet",
+          "registros": 1223,
+          "bytes": 29108
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/inscripciones/data/00001-39-e2dec173-cd36-4295-bb8d-20ec59399d62-0-00001.parquet",
+          "registros": 1203,
+          "bytes": 28799
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/inscripciones/data/00002-41-e2dec173-cd36-4295-bb8d-20ec59399d62-0-00001.parquet",
+          "registros": 1201,
+          "bytes": 28862
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/inscripciones/data/00003-40-e2dec173-cd36-4295-bb8d-20ec59399d62-0-00001.parquet",
+          "registros": 1269,
+          "bytes": 29660
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/inscripciones/data/00004-42-e2dec173-cd36-4295-bb8d-20ec59399d62-0-00001.parquet",
+          "registros": 1258,
+          "bytes": 29849
+        },
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/inscripciones/data/00005-43-e2dec173-cd36-4295-bb8d-20ec59399d62-0-00001.parquet",
+          "registros": 1230,
+          "bytes": 29275
+        }
+      ]
+    },
+    {
+      "esquema": "silver",
+      "tabla": "materias",
+      "filas": 48,
+      "ddl": "CREATE TABLE iceberg.silver.materias (\n   materia_id varchar,\n   materia varchar,\n   carrera_id varchar,\n   nivel integer,\n   creditos integer\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://silver/academico/materias'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/materias/data/00000-3-972d55e8-1e75-4bce-a1fa-84d32e52a35d-0-00001.parquet",
+          "registros": 48,
+          "bytes": 2505
+        }
+      ]
+    },
+    {
+      "esquema": "silver",
+      "tabla": "periodos",
+      "filas": 4,
+      "ddl": "CREATE TABLE iceberg.silver.periodos (\n   periodo_id varchar,\n   inicio date,\n   fin date\n)\nWITH (\n   compression_codec = 'SNAPPY',\n   format = 'PARQUET',\n   format_version = 2,\n   location = 's3a://silver/academico/periodos'\n)",
+      "archivos": [
+        {
+          "formato": "PARQUET",
+          "ruta": "s3a://silver/academico/periodos/data/00000-5-bb1a34d6-529b-43ba-a10e-665542acf5d8-0-00001.parquet",
+          "registros": 4,
+          "bytes": 977
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+Tue Dec  1 01:23:36 AM UTC 2026
+Consulta 1 | 20 filas
+periodo_id | sede | estudiantes | inscripciones
+["2025-1", "La Paz", 106, 424]
+["2025-1", "El Alto", 85, 340]
+["2025-1", "Cochabamba", 64, 256]
+["2025-1", "Santa Cruz", 54, 216]
+["2025-1", "Sucre", 19, 76]
+Consulta 2 | 12 filas
+periodo_id | carrera_id | estudiantes | cambio
+["2025-1", "ADM", 118, null]
+["2025-2", "ADM", 173, 55]
+["2026-1", "ADM", 204, 31]
+["2026-2", "ADM", 199, -5]
+["2025-1", "IND", 112, null]
+Consulta 3 | 44 filas
+periodo_id | carrera_id | materia | evaluados | tasa_aprobacion | puesto
+["2025-1", "ADM", "Administración I", 118, 0.8813559322033898, 1]
+["2025-1", "ADM", "Matemática Financiera I", 118, 0.8983050847457628, 2]
+["2025-1", "ADM", "Comunicación Empresarial", 118, 0.9067796610169492, 3]
+["2025-1", "IND", "Introducción a Ingeniería", 112, 0.8928571428571429, 1]
+["2025-1", "IND", "Cálculo I", 112, 0.9017857142857143, 2]
+Consulta 4 | 55 filas
+periodo_id | carrera_id | materia | promedio | promedio_carrera
+["2025-1", "ADM", "Comunicación Empresarial", 70.66186440677967, 70.36694915254236]
+["2025-1", "ADM", "Contabilidad I", 70.5635593220339, 70.36694915254236]
+["2025-1", "IND", "Física I", 69.65267857142857, 69.1609375]
+["2025-1", "IND", "Introducción a Ingeniería", 69.29196428571429, 69.1609375]
+["2025-1", "SIS", "Álgebra", 68.73163265306123, 68.23469387755102]
+Consulta 5 | 20 filas
+periodo_id | sede | ausencias | sesiones | proporcion_ausencias
+["2025-1", "Cochabamba", 828, 6144, 0.134765625]
+["2025-2", "Cochabamba", 1083, 8160, 0.13272058823529412]
+["2026-1", "Cochabamba", 1204, 9216, 0.1306423611111111]
+["2026-2", "Cochabamba", 1224, 9312, 0.13144329896907217]
+["2025-1", "El Alto", 1065, 8160, 0.13051470588235295]
+Consulta 6 | 6 filas
+cohorte | periodo_id | periodo_siguiente | estudiantes_base | retenidos | tasa_retencion
+["2025-1", "2025-1", "2025-2", 328, 284, 0.8658536585365854]
+["2025-1", "2025-2", "2026-1", 284, 249, 0.8767605633802817]
+["2025-1", "2026-1", "2026-2", 249, 215, 0.8634538152610441]
+["2025-2", "2025-2", "2026-1", 172, 147, 0.8546511627906976]
+["2025-2", "2026-1", "2026-2", 147, 128, 0.8707482993197279]
+Consulta 7 | 36 filas
+periodo_id | carrera_id | riesgo | estudiantes | proporcion
+["2025-1", "ADM", "alto", 16, 0.13559322033898305]
+["2025-1", "ADM", "bajo", 73, 0.6186440677966102]
+["2025-1", "ADM", "medio", 29, 0.2457627118644068]
+["2025-1", "IND", "alto", 19, 0.16964285714285715]
+["2025-1", "IND", "bajo", 58, 0.5178571428571429]
+Consulta 8 | 72 filas
+estudiante_id | periodo_id | sede | carrera_id | promedio | tasa_asistencia
+["E00275", "2026-2", "Cochabamba", "ADM", 34.724999999999994, 0.9479166666666666]
+["E00088", "2026-2", "Sucre", "IND", 34.824999999999996, 0.8333333333333334]
+["E00434", "2026-2", "El Alto", "IND", 35.425, 0.765625]
+["E00056", "2026-2", "El Alto", "SIS", 40.05, 0.7864583333333333]
+["E00347", "2026-2", "Cochabamba", "SIS", 40.675, 0.9479166666666666]
+Consulta 9 | 16 filas
+periodo_id | banda | estudiantes | promedio
+["2025-1", "90 a 100 %", 113, 71.6546460176991]
+["2025-1", "80 a 89 %", 118, 68.848093220339]
+["2025-1", "70 a 79 %", 68, 68.82610294117647]
+["2025-1", "menor de 70 %", 29, 63.27931034482758]
+["2025-2", "90 a 100 %", 141, 73.17269503546103]
+Consulta 10 | 112 filas
+fecha | tipo | eventos | ausencias | promedio_nota
+["2025-02-10", "asistencia", 1312, 166, null]
+["2025-02-13", "asistencia", 1312, 177, null]
+["2025-02-17", "asistencia", 1312, 183, null]
+["2025-02-20", "asistencia", 1312, 200, null]
+["2025-02-24", "asistencia", 1312, 174, null]
+Consultas ejecutadas: 10

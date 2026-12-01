@@ -1,0 +1,50 @@
+VERIFICACIÓN DE RECURSOS | Sistema académico
+
+VM1
+ubuntuserver
+Sat Nov 28 23:20:05 UTC 2026
+               total        used        free      shared  buff/cache   available
+Mem:           13209        4041        1984          35        7545        9167
+Swap:              0           0           0
+/dev/mapper/ubuntu--vg-ubuntu--lv   58G   51G  5.0G  91% /
+bigdata-academico-nodemanager-1 | CPU 3.03% | RAM 250.9MiB / 12.9GiB
+bigdata-academico-resourcemanager-1 | CPU 7.77% | RAM 301.9MiB / 12.9GiB
+bigdata-academico-hive-metastore-1 | CPU 0.58% | RAM 544.9MiB / 12.9GiB
+bigdata-academico-superset-1 | CPU 0.17% | RAM 229.3MiB / 12.9GiB
+bigdata-academico-kafka-1 | CPU 8.29% | RAM 380.9MiB / 12.9GiB
+bigdata-academico-trino-1 | CPU 12.26% | RAM 887MiB / 12.9GiB
+bigdata-academico-datanode-1 | CPU 0.91% | RAM 280MiB / 12.9GiB
+bigdata-academico-namenode-1 | CPU 3.38% | RAM 261.2MiB / 12.9GiB
+bigdata-academico-postgres-1 | CPU 17.09% | RAM 94.67MiB / 12.9GiB
+bigdata-academico-minio-1 | CPU 0.33% | RAM 99.62MiB / 12.9GiB
+spark-lotes.log
+26/11/28 23:09:17 INFO SparkContext: Submitted application: Academico-Bronze-Silver-Gold
+26/11/28 23:12:00 INFO SparkContext: SparkContext is stopping with exitCode 0.
+spark-streaming.log
+26/11/28 23:13:00 INFO SparkContext: Submitted application: Academico-Structured-Streaming
+MICROLOTE 0: 341487 mensajes Kafka
+26/11/28 23:16:48 INFO SparkContext: SparkContext is stopping with exitCode 0.
+
+VM2
+vm2
+Sat Nov 28 11:20:05 PM UTC 2026
+               total        used        free      shared  buff/cache   available
+Mem:            2968        1810          66           1        1091         970
+Swap:              0           0           0
+/dev/sda2        40G   16G   22G  42% /
+bigdata-academico-kafka-1 | CPU 9.67% | RAM 391.2MiB / 2.899GiB
+bigdata-academico-trino-1 | CPU 4.84% | RAM 665.1MiB / 2.899GiB
+bigdata-academico-datanode-1 | CPU 0.84% | RAM 191.8MiB / 2.899GiB
+bigdata-academico-nodemanager-1 | CPU 0.51% | RAM 192.5MiB / 2.899GiB
+
+VM3
+vm3
+Sat Nov 28 11:20:12 PM UTC 2026
+               total        used        free      shared  buff/cache   available
+Mem:            1642        1377          72           0         350         265
+Swap:           2047        1023        1024
+/dev/mapper/ubuntu--vg-ubuntu--lv   23G   14G  8.2G  62% /
+bigdata-academico-kafka-1 | CPU 16.68% | RAM 139.4MiB / 1.604GiB
+bigdata-academico-trino-1 | CPU 6.52% | RAM 417.3MiB / 1.604GiB
+bigdata-academico-datanode-1 | CPU 0.44% | RAM 31.76MiB / 1.604GiB
+bigdata-academico-nodemanager-1 | CPU 1.33% | RAM 50.68MiB / 1.604GiB

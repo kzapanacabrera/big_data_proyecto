@@ -1,0 +1,7 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+sha256:367af12004bc0cba12f4c77fa6638bd3e40fa14ba9fac2625f499f74eb6558b1
+199368 eventos confirmados por Kafka en academico.eventos
+199368 eventos únicos leídos desde academico.eventos

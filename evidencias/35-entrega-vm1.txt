@@ -1,0 +1,86 @@
+2026-12-01T01:22:40Z
+ubuntuserver
+/home/kevin/bigdata-academico
+lo               UNKNOWN        127.0.0.1/8 10.77.36.11/32 
+active
+active
+4
+               total        used        free      shared  buff/cache   available
+Mem:           13209        4261        5656          16        3634        8948
+Swap:              0           0           0
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   58G   51G  4.9G  92% /
+e73553352fadf0b5b3f2a97270cb06b543668f854e869375c66e9867b3545401  infra/compose.vm1.yml
+c81a92bd9957c3f0368829e4e77b7f561847cce362d98efdfa7a49d76b2fd87e  infra/nodos/vm1.env
+infra/.dockerignore
+infra/arrancar-superset.sh
+infra/arrancar-vm1.sh
+infra/cargar-bronze.sh
+infra/compose.vm1.yml
+infra/desplegar-nodo.sh
+infra/ejecutar-spark-vm1.sh
+infra/hadoop/iniciar.sh
+infra/hive.Dockerfile
+infra/hive/core-site.xml
+infra/kafka-cliente.Dockerfile
+infra/minio.Dockerfile
+infra/nodos/vm1.env
+infra/red-cluster.sh
+infra/servicios-comunes.yml
+infra/superset.Dockerfile
+infra/superset/iniciar.sh
+infra/trino/config/config.properties
+infra/trino/config/jvm.config
+infra/trino/config/node.properties
+infra/trino/preparar.sh
+infra/verificar-cluster.sh
+{"nodeId":"academico-vm1","state":"ACTIVE","nodeVersion":{"version":"484"},"environment":"academico","coordinator":true,"coordinatorId":"3j5w7","starting":false,"uptime":"3.86h"}
+NAMES                                 STATUS
+bigdata-academico-nodemanager-1       Up 4 hours
+bigdata-academico-resourcemanager-1   Up 4 hours
+bigdata-academico-hive-metastore-1    Up 4 hours
+bigdata-academico-superset-1          Up 4 hours (healthy)
+bigdata-academico-kafka-1             Up 4 hours
+bigdata-academico-trino-1             Up 4 hours (healthy)
+bigdata-academico-datanode-1          Up 4 hours
+bigdata-academico-namenode-1          Up 4 hours
+bigdata-academico-postgres-1          Up 4 hours (healthy)
+bigdata-academico-minio-1             Up 4 hours
+bigdata-academico-nodemanager-1 | CPU 0.93% | RAM 320.5MiB / 12.9GiB
+bigdata-academico-resourcemanager-1 | CPU 2.80% | RAM 388.6MiB / 12.9GiB
+bigdata-academico-hive-metastore-1 | CPU 0.50% | RAM 872.3MiB / 12.9GiB
+bigdata-academico-superset-1 | CPU 0.05% | RAM 459.4MiB / 12.9GiB
+bigdata-academico-kafka-1 | CPU 8.97% | RAM 432.6MiB / 12.9GiB
+bigdata-academico-trino-1 | CPU 8.85% | RAM 1.172GiB / 12.9GiB
+bigdata-academico-datanode-1 | CPU 1.34% | RAM 311.3MiB / 12.9GiB
+bigdata-academico-namenode-1 | CPU 2.04% | RAM 341.1MiB / 12.9GiB
+bigdata-academico-postgres-1 | CPU 0.05% | RAM 100.3MiB / 12.9GiB
+bigdata-academico-minio-1 | CPU 0.40% | RAM 193.4MiB / 12.9GiB
+bigdata-academico_hdfs-data
+bigdata-academico_hdfs-name
+bigdata-academico_kafka
+bigdata-academico_minio
+bigdata-academico_postgres
+bigdata-academico_superset
+bigdata-academico_yarn-data
+academico
+auditoria
+datos/bronze
+estado/streaming
+0
+1
+2
+MinIO HTTP 200
+Superset HTTP 200
+
+Validacion Compose e interfaces
+Tue Dec  1 01:27:45 UTC 2026
+Compose valido vm1
+9864/datanode.html 200
+8042/node 200
+8080/v1/info 200
+26/12/01 01:27:14 INFO SparkContext: Submitted application: Spark Pi
+2026-12-01 01:27:48 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at /10.77.36.11:8032
+Total number of applications (application-types: [], states: [FINISHED] and tags: []):0
+                Application-Id	    Application-Name	    Application-Type	      User	     Queue	             State	       Final-State	       Progress	                       Tracking-URL
+bigdata-academico-streaming Up 4 minutes

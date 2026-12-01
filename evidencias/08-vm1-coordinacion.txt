@@ -1,0 +1,7 @@
+Hadoop en VM1
+docker.io/apache/hadoop:3.4.2
+SERVICE           STATUS
+minio             Up 3 minutes
+namenode          Up 2 seconds
+postgres          Up 3 minutes (healthy)
+resourcemanager   Up 2 seconds

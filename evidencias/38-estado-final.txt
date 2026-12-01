@@ -1,0 +1,10 @@
+Tue Dec  1 16:09:14 UTC 2026
+/bigdata-academico-generador running reinicios=0 politica=unless-stopped
+/bigdata-academico-streaming running reinicios=0 politica=unless-stopped
+{"sesion": "LIVE-dce1bd66b529", "utc": "2026-12-01T16:08:58.486787+00:00", "eventos_generados": 320, "mensajes_confirmados": 334, "mensajes_pendientes": 2, "topic": "academico.eventos"}
+{"sesion": "LIVE-dce1bd66b529", "utc": "2026-12-01T16:09:08.524613+00:00", "eventos_generados": 340, "mensajes_confirmados": 355, "mensajes_pendientes": 2, "topic": "academico.eventos"}
+MICROLOTE 36: 58 mensajes Kafka
+MICROLOTE 37: 63 mensajes Kafka
+MICROLOTE 38: 62 mensajes Kafka
+MICROLOTE 39: 63 mensajes Kafka
+MICROLOTE 40: 62 mensajes Kafka

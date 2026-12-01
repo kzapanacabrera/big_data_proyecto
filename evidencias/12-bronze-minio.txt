@@ -1,0 +1,10 @@
+Bucket bronze disponible
+Bucket silver disponible
+Bucket gold disponible
+s3://bronze/academico/estudiantes.csv | SHA-256 6d4901ac88f46615e6331341cbb9b349b1c5c76a42e3ed78cb2ce877e66b414a
+s3://bronze/academico/materias.csv | SHA-256 d5cc7b458e0945527b20fc9b939809e00745823eec986fa38d1a1dabe640ae1e
+s3://bronze/academico/periodos.csv | SHA-256 c2b265f9fc56db93a320a68d0a5f8cd98a3d46c02120ca44643d916c0b6e8bff
+s3://bronze/academico/inscripciones.csv | SHA-256 f4abf3d63c2c70e4af1793d9170bba63550b50634cc5eb789a4727e459aa0490
+s3://bronze/academico/calificaciones.csv | SHA-256 d70a4a3e8723ad47fcba7ad263a9c93cc616276f88b289fe2f0f31cbec5069f5
+s3://bronze/academico/eventos.jsonl | SHA-256 d33f9df60adc797a51614987dfef73f4acef74ef7ed8bbdca80a409bd5a6415f
+s3://bronze/academico/manifiesto.json | SHA-256 e564586f9dff0a694812e9e339a23ad5b15648cf0ef5da735483fda388994434

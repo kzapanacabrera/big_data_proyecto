@@ -1,0 +1,1 @@
+{"ruta": "/home/kevin/bigdata-academico/entrega", "archivos_verificados": 147, "bytes_del_paquete": 8288043, "resultado": "SHA-256 de todos los archivos correcto"}

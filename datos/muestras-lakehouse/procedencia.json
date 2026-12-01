@@ -1,0 +1,26 @@
+{
+  "silver.estudiantes.parquet": {
+    "origen": "s3a://silver/academico/estudiantes/data/00000-1-4f258d1e-324b-49ec-bdd1-7e73fd920eec-0-00001.parquet",
+    "sha256": "90e6946d479c9c1c4a2e2f94f12834a4104643855abfc0d1e12a8337fcb25b61",
+    "bytes": 16809
+  },
+  "gold.matricula_periodo.parquet": {
+    "origen": "s3a://gold/academico/matricula_periodo/data/00000-51-87abc081-d405-4a2c-a1f6-3380b2ed83e6-0-00001.parquet",
+    "sha256": "2b51fa671bce2aae25ef02b9840fd052de50ee87368a4cdb69d0507752499469",
+    "bytes": 2222
+  },
+  "silver.estudiantes.metadata.json": {
+    "origen": "s3a://silver/academico/estudiantes/metadata/00001-f233bb61-4553-427b-8be7-76ad59c2955f.metadata.json",
+    "sha256": "555ed3be9c7f81685748fcd7223a2dc38b589ad7db8dd9d6503a4783789f639f",
+    "bytes": 2859
+  },
+  "gold.matricula_periodo.metadata.json": {
+    "origen": "s3a://gold/academico/matricula_periodo/metadata/00001-6f8ec8ab-1f47-4298-91b4-38ed0d937773.metadata.json",
+    "sha256": "0f9feb4dcf01fe92371ed9c583a5f49e0d7205c9b53c3e12c42d4333c941ca89",
+    "bytes": 2810
+  },
+  "exportacion_superset": {
+    "ruta": "academico/superset/dashboards-academicos.zip",
+    "sha256": "62f8efed4a004ed8433edfc9000327e24d853f7dd05b1cd50177bed688630be9"
+  }
+}

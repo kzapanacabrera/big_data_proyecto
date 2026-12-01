@@ -1,0 +1,80 @@
+SERVICIOS Y PUERTOS | Verificación de las tres VM
+
+Host: ubuntuserver
+NAMES                                 STATUS                    PORTS
+bigdata-academico-nodemanager-1       Up 8 minutes              
+bigdata-academico-resourcemanager-1   Up 8 minutes              
+bigdata-academico-hive-metastore-1    Up 19 minutes             10000/tcp, 10.77.36.11:9083->9083/tcp, 10002/tcp
+bigdata-academico-superset-1          Up 27 minutes (healthy)   127.0.0.1:8090->8088/tcp
+bigdata-academico-kafka-1             Up 30 minutes             
+bigdata-academico-trino-1             Up 31 minutes (healthy)   10.77.36.11:8080->8080/tcp
+bigdata-academico-datanode-1          Up 42 minutes             
+bigdata-academico-namenode-1          Up 43 minutes             
+bigdata-academico-postgres-1          Up 46 minutes (healthy)   127.0.0.1:55432->5432/tcp
+bigdata-academico-minio-1             Up 46 minutes             10.77.36.11:9000->9000/tcp, 127.0.0.1:9000-9001->9000-9001/tcp
+
+Sockets del proyecto y SSH:
+10.77.36.11:9000
+10.77.36.11:9083
+127.0.0.1:9001
+127.0.0.1:9000
+10.77.36.11:9866
+10.77.36.11:9867
+10.77.36.11:9864
+10.77.36.11:9870
+0.0.0.0:22
+127.0.0.1:55432
+10.77.36.11:8030
+10.77.36.11:8031
+10.77.36.11:8020
+10.77.36.11:8042
+10.77.36.11:8040
+10.77.36.11:8041
+10.77.36.11:8032
+10.77.36.11:8033
+10.77.36.11:8088
+10.77.36.11:8080
+127.0.0.1:8090
+[::ffff:10.77.36.11]:9092
+[::ffff:10.77.36.11]:9093
+[::]:22
+
+Host: vm2
+NAMES                             STATUS                    PORTS
+bigdata-academico-kafka-1         Up 30 minutes             
+bigdata-academico-trino-1         Up 37 minutes (healthy)   10.77.36.12:8080->8080/tcp
+bigdata-academico-datanode-1      Up 42 minutes             
+bigdata-academico-nodemanager-1   Up 42 minutes             
+
+Sockets del proyecto y SSH:
+10.77.36.12:8080
+10.77.36.12:8042
+10.77.36.12:8040
+10.77.36.12:8041
+10.77.36.12:9866
+10.77.36.12:9867
+10.77.36.12:9864
+0.0.0.0:22
+[::ffff:10.77.36.12]:9092
+[::ffff:10.77.36.12]:9093
+[::]:22
+
+Host: vm3
+NAMES                             STATUS                    PORTS
+bigdata-academico-kafka-1         Up 29 minutes             
+bigdata-academico-trino-1         Up 35 minutes (healthy)   10.77.36.13:8080->8080/tcp
+bigdata-academico-datanode-1      Up 42 minutes             
+bigdata-academico-nodemanager-1   Up 42 minutes             
+
+Sockets del proyecto y SSH:
+10.77.36.13:9866
+10.77.36.13:9867
+10.77.36.13:9864
+0.0.0.0:22
+10.77.36.13:8080
+10.77.36.13:8042
+10.77.36.13:8040
+10.77.36.13:8041
+[::]:22
+[::ffff:10.77.36.13]:9092
+[::ffff:10.77.36.13]:9093

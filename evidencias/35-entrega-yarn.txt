@@ -1,0 +1,11 @@
+Tue Dec  1 01:34:30 UTC 2026
+26/12/01 01:31:19 INFO Client: Application report for application_1796074249483_0001 (state: ACCEPTED)
+26/12/01 01:31:49 INFO Client: Application report for application_1796074249483_0001 (state: ACCEPTED)
+26/12/01 01:32:20 INFO Client: Application report for application_1796074249483_0001 (state: ACCEPTED)
+26/12/01 01:32:50 INFO Client: Application report for application_1796074249483_0001 (state: ACCEPTED)
+26/12/01 01:33:20 INFO Client: Application report for application_1796074249483_0001 (state: ACCEPTED)
+26/12/01 01:33:50 INFO Client: Application report for application_1796074249483_0001 (state: ACCEPTED)
+26/12/01 01:33:59 INFO Client: Application report for application_1796074249483_0001 (state: RUNNING)
+Pi is roughly 3.139158923948655
+26/12/01 01:34:27 INFO SparkContext: Successfully stopped SparkContext
+{"id": "application_1796074249483_0001", "state": "FINISHED", "finalStatus": "SUCCEEDED", "diagnostics": "", "amHostHttpAddress": "vm2:8042", "runningContainers": -1, "elapsedTime": 401780}

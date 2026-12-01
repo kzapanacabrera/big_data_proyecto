@@ -1,0 +1,8 @@
+Interfaces web alcanzadas desde Windows con el reenvío SSH de VM1
+2026-11-29T00:01:30Z
+Superset | HTTP 200 | http://127.0.0.1:8090/login/
+MinIO | HTTP 200 | http://127.0.0.1:9001/
+HDFS | HTTP 200 | http://127.0.0.1:9870/index.html
+YARN | HTTP 200 | http://127.0.0.1:8088/cluster
+Trino | HTTP 200 | http://127.0.0.1:8080/ui/
+Spark | HTTP 200 | http://127.0.0.1:4040/StreamingQuery/

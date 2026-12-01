@@ -1,0 +1,1 @@
+{"guia": "/home/kevin/bigdata-academico/GUIA_DEMOSTRACION_COMPLETA.md", "copia": "/home/kevin/bigdata-academico/entrega/GUIA_DEMOSTRACION_COMPLETA.md", "bloques_bash_validados": 17, "archivos_verificados_en_entrega": 148}

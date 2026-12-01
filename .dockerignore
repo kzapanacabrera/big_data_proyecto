@@ -1,0 +1,6 @@
+**
+!academico/
+!academico/requirements-kafka.txt
+!academico/kafka_eventos.py
+!infra/
+!infra/kafka-cliente.Dockerfile

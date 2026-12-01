@@ -1,0 +1,46 @@
+2026-12-01T01:22:47Z
+vm3
+/home/ubuntu/bigdata-academico
+lo               UNKNOWN        127.0.0.1/8 10.77.36.13/32 
+active
+active
+4
+               total        used        free      shared  buff/cache   available
+Mem:            3398        2211         242           1        1172        1186
+Swap:           2047          27        2020
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   23G   14G  7.7G  65% /
+24cc3a6d336142f351c1610e1f914dfcb2f52e51087b0baa668afa1c259c240b  infra/compose.vm3.yml
+16a9d570a7d79ed616fc397f189dd653e572fd11c8e6c84eb6f2954352a4e1c1  infra/nodos/vm3.env
+infra/compose.vm3.yml
+infra/desplegar-nodo.sh
+infra/hadoop/iniciar.sh
+infra/nodos/vm3.env
+infra/red-cluster.sh
+infra/servicios-comunes.yml
+infra/trino/config/config.properties
+infra/trino/config/jvm.config
+infra/trino/config/node.properties
+infra/trino/preparar.sh
+{"nodeId":"academico-vm3","state":"ACTIVE","nodeVersion":{"version":"484"},"environment":"academico","coordinator":false,"starting":false,"uptime":"11.93m"}
+
+NAMES                             STATUS
+bigdata-academico-kafka-1         Up 13 minutes
+bigdata-academico-trino-1         Up 13 minutes (healthy)
+bigdata-academico-datanode-1      Up 13 minutes
+bigdata-academico-nodemanager-1   Up 13 minutes
+bigdata-academico-kafka-1 | CPU 21.66% | RAM 384.1MiB / 3.318GiB
+bigdata-academico-trino-1 | CPU 13.12% | RAM 546.3MiB / 3.318GiB
+bigdata-academico-datanode-1 | CPU 0.54% | RAM 188.3MiB / 3.318GiB
+bigdata-academico-nodemanager-1 | CPU 4.33% | RAM 177.6MiB / 3.318GiB
+bigdata-academico_hdfs-data
+bigdata-academico_kafka
+bigdata-academico_yarn-data
+
+Validacion Compose e interfaces
+Tue Dec  1 01:27:50 AM UTC 2026
+
+Compose valido vm3
+9864/datanode.html 200
+8042/node 200
+8080/v1/info 200

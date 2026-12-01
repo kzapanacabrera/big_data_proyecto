@@ -1,0 +1,8 @@
+Eventos en 15 minutos | 1 filas
+Ausentismo en vivo | 1 filas
+Nota media en vivo | 1 filas
+Aprobación en vivo | 1 filas
+Eventos por minuto | 8 filas
+Ausentismo por sede en vivo | 5 filas
+Nota media por carrera en vivo | 3 filas
+TABLERO_EN_VIVO /superset/dashboard/academico-en-vivo/

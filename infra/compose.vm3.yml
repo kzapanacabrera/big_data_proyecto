@@ -1,0 +1,25 @@
+name: bigdata-academico
+
+services:
+  datanode:
+    extends: {file: servicios-comunes.yml, service: hadoop}
+    command: ["datanode"]
+    volumes:
+      - hdfs-data:/project-data
+
+  nodemanager:
+    extends: {file: servicios-comunes.yml, service: hadoop}
+    command: ["nodemanager"]
+    volumes:
+      - yarn-data:/project-data
+
+  kafka:
+    extends: {file: servicios-comunes.yml, service: kafka}
+
+  trino:
+    extends: {file: servicios-comunes.yml, service: trino}
+
+volumes:
+  hdfs-data:
+  yarn-data:
+  kafka:

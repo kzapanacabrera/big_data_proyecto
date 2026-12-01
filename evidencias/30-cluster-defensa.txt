@@ -1,0 +1,17 @@
+Validacion actual del cluster de tres VM
+Sun Nov 29 18:28:24 UTC 2026
+HDFS ['10.77.36.11:9866', '10.77.36.12:9866', '10.77.36.13:9866']
+YARN ['vm2', '10.77.36.13', 'ubuntuserver']
+Consulta 1 | 3 filas
+node_id | state
+["academico-vm1", "active"]
+["academico-vm2", "active"]
+["academico-vm3", "active"]
+Consultas ejecutadas: 1
+Topic: academico.eventos	TopicId: o0J58QhQQmi261uE_PNzbw	PartitionCount: 3	ReplicationFactor: 3	Configs: min.insync.replicas=2
+	Topic: academico.eventos	Partition: 0	Leader: 1	Replicas: 1,2,3	Isr: 2,1,3	Elr: 	LastKnownElr: 
+	Topic: academico.eventos	Partition: 1	Leader: 2	Replicas: 2,3,1	Isr: 2,1,3	Elr: 	LastKnownElr: 
+	Topic: academico.eventos	Partition: 2	Leader: 3	Replicas: 3,1,2	Isr: 2,1,3	Elr: 	LastKnownElr: 
+OK
+0
+1

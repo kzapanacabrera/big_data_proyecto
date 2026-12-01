@@ -1,0 +1,15 @@
+{
+  "guia_local": "GUIA_DEMOSTRACION_COMPLETA.md",
+  "copias_ubuntu": [
+    "/home/kevin/bigdata-academico/GUIA_DEMOSTRACION_COMPLETA.md",
+    "/home/kevin/bigdata-academico/entrega/GUIA_DEMOSTRACION_COMPLETA.md"
+  ],
+  "sha256": "ee60c82181b2a86bea24c5f6be5b58d0712a3725879809314638409cb47c2233",
+  "bloques_bash_validos": 31,
+  "rutas_ejecucion_confirmadas": 19,
+  "archivos_entrega_verificados": 168,
+  "fecha": "2026-12-01",
+  "bloques_powershell_validos": 4,
+  "enlaces_locales_validos": 6,
+  "alcance": "Actualización documental y validación de sintaxis y rutas. No se ejecutaron los bloques que generan datos ni se reiniciaron servicios."
+}
